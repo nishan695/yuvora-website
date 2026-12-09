@@ -2,7 +2,7 @@ export const FOUNDERS = [
   {
     id: 'nishan-singh',
     name: 'Nishan Singh',
-    designation: 'Co-Founder & Frontend Developer',
+    designation: 'Founder & Frontend Developer',
     biography:
       "Nishan's role at YUVORA TECH is focused on frontend development and product interfaces.",
     photoUrl: null,
@@ -12,7 +12,7 @@ export const FOUNDERS = [
   {
     id: 'sanjog-pathak',
     name: 'Sanjog Pathak',
-    designation: 'Co-Founder & Project Manager',
+    designation: 'Founder & Project Manager',
     biography:
       'Sanjog coordinates project work and brings a project-management perspective to the founding team.',
     photoUrl: null,
@@ -22,7 +22,7 @@ export const FOUNDERS = [
   {
     id: 'ganesh-nepali',
     name: 'Ganesh Nepali',
-    designation: 'Co-Founder & Frontend Developer',
+    designation: 'Founder & Frontend Developer',
     biography:
       'Ganesh contributes to frontend development across YUVORA TECH’s software products.',
     photoUrl: null,
@@ -32,7 +32,7 @@ export const FOUNDERS = [
   {
     id: 'aadarsh-chaudhary',
     name: 'Aadarsh Chaudhary',
-    designation: 'Co-Founder & Backend Developer',
+    designation: 'Founder & Backend Developer',
     biography:
       'Aadarsh contributes to backend development as YUVORA TECH builds its software products.',
     photoUrl: null,
