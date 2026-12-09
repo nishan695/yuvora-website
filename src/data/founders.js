@@ -10,11 +10,11 @@ export const FOUNDERS = [
     linkedinUrl: null,
   },
   {
-    id: 'sangoj-pathak',
-    name: 'Sangoj Pathak',
+    id: 'sanjog-pathak',
+    name: 'Sanjog Pathak',
     designation: 'Co-Founder & Project Manager',
     biography:
-      'Sangoj coordinates project work and brings a project-management perspective to the founding team.',
+      'Sanjog coordinates project work and brings a project-management perspective to the founding team.',
     photoUrl: null,
     photoAlt: null,
     linkedinUrl: null,
