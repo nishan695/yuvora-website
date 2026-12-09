@@ -1,0 +1,153 @@
+import { GridContainer } from '../components/layout/GridContainer';
+import { PageHero } from '../components/ui/PageHero';
+import { Button } from '../components/ui/Button';
+import { COMPANY_INFO } from '../data/company';
+
+export function ContactPage() {
+  const handleSubmit = (event) => {
+    event.preventDefault();
+    const formData = new FormData(event.currentTarget);
+    const subject = encodeURIComponent(`Website inquiry: ${formData.get('scope')}`);
+    const body = encodeURIComponent(
+      [
+        `Name: ${formData.get('name')}`,
+        `Email: ${formData.get('email')}`,
+        `Inquiry: ${formData.get('scope')}`,
+        '',
+        String(formData.get('brief')),
+      ].join('\n')
+    );
+
+    window.location.href = `mailto:${COMPANY_INFO.contactEmail}?subject=${subject}&body=${body}`;
+  };
+
+  return (
+    <>
+      <PageHero
+        kicker={`Contact · ${COMPANY_INFO.origin}`}
+        titleLines={['Tell us what your', 'business needs.']}
+        summary="Share the business or technology challenge you are working through. We will start with the problem, not an assumed solution."
+      />
+
+      <section className="bg-white">
+        <GridContainer className="py-16 sm:py-20 lg:py-24">
+          <div className="grid grid-cols-1 gap-12 lg:grid-cols-12">
+            <aside className="space-y-8 lg:col-span-4 lg:border-r lg:border-[var(--color-rule-light)] lg:pr-8">
+              <div>
+                <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-[var(--color-slate-muted)]">
+                  Email
+                </p>
+                <a
+                  href={`mailto:${COMPANY_INFO.contactEmail}`}
+                  className="mt-2 inline-block text-[16px] font-semibold text-[var(--color-charcoal)] hover:text-[var(--color-cobalt)]"
+                >
+                  {COMPANY_INFO.contactEmail}
+                </a>
+              </div>
+
+              <div className="border-t border-[var(--color-rule-light)] pt-6">
+                <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-[var(--color-slate-muted)]">
+                  Location
+                </p>
+                <p className="mt-2 text-[15px] font-medium text-[var(--color-charcoal)]">
+                  {COMPANY_INFO.origin}
+                </p>
+                <p className="mt-1 text-[14px] text-[var(--color-slate-muted)]">
+                  {COMPANY_INFO.timezone}
+                </p>
+              </div>
+
+              <div className="border-t border-[var(--color-rule-light)] pt-6">
+                <p className="text-[14px] leading-[1.7] text-[var(--color-slate-muted)]">
+                  Submitting the form opens your email app with the message details. Review and
+                  send the email there.
+                </p>
+              </div>
+            </aside>
+
+            <div className="lg:col-span-8">
+              <form onSubmit={handleSubmit} className="space-y-6">
+                <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
+                  <div>
+                    <label
+                      htmlFor="contact-name"
+                      className="block text-[13px] font-medium text-[var(--color-charcoal)]"
+                    >
+                      Your name
+                    </label>
+                    <input
+                      id="contact-name"
+                      name="name"
+                      type="text"
+                      autoComplete="name"
+                      required
+                      placeholder="Full name"
+                      className="mt-2 w-full border border-[var(--color-rule-strong)] bg-white px-4 py-3 text-[15px] text-[var(--color-charcoal)] outline-none transition-colors focus:border-[var(--color-cobalt)]"
+                    />
+                  </div>
+                  <div>
+                    <label
+                      htmlFor="contact-email"
+                      className="block text-[13px] font-medium text-[var(--color-charcoal)]"
+                    >
+                      Email address
+                    </label>
+                    <input
+                      id="contact-email"
+                      name="email"
+                      type="email"
+                      autoComplete="email"
+                      required
+                      placeholder="name@company.com"
+                      className="mt-2 w-full border border-[var(--color-rule-strong)] bg-white px-4 py-3 text-[15px] text-[var(--color-charcoal)] outline-none transition-colors focus:border-[var(--color-cobalt)]"
+                    />
+                  </div>
+                </div>
+
+                <div>
+                  <label
+                    htmlFor="contact-scope"
+                    className="block text-[13px] font-medium text-[var(--color-charcoal)]"
+                  >
+                    What is your inquiry about?
+                  </label>
+                  <select
+                    id="contact-scope"
+                    name="scope"
+                    className="mt-2 w-full border border-[var(--color-rule-strong)] bg-white px-4 py-3 text-[15px] text-[var(--color-charcoal)] outline-none transition-colors focus:border-[var(--color-cobalt)]"
+                  >
+                    <option value="Software development">Software development</option>
+                    <option value="IT solutions">IT solutions</option>
+                    <option value="YUVORA POS">YUVORA POS</option>
+                    <option value="Other">Other</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label
+                    htmlFor="contact-brief"
+                    className="block text-[13px] font-medium text-[var(--color-charcoal)]"
+                  >
+                    How can we help?
+                  </label>
+                  <textarea
+                    id="contact-brief"
+                    name="brief"
+                    rows={6}
+                    required
+                    placeholder="Describe the business need or technology challenge."
+                    className="mt-2 w-full border border-[var(--color-rule-strong)] bg-white px-4 py-3 text-[15px] leading-[1.6] text-[var(--color-charcoal)] outline-none transition-colors focus:border-[var(--color-cobalt)]"
+                  />
+                </div>
+
+                <Button type="submit" variant="primary">
+                  Continue to email
+                </Button>
+              </form>
+            </div>
+          </div>
+        </GridContainer>
+      </section>
+    </>
+  );
+}

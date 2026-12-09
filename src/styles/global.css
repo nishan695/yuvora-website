@@ -1,0 +1,86 @@
+@layer base {
+  html {
+    background-color: var(--color-paper);
+    color: var(--color-charcoal);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--color-paper);
+    color: var(--color-charcoal);
+    overflow-x: clip;
+  }
+
+  ::selection {
+    background-color: var(--color-cobalt);
+    color: var(--color-paper);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-cobalt);
+    outline-offset: 3px;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.032em;
+  }
+
+  code,
+  pre,
+  .font-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Editorial Utilities */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.hairline-t {
+  border-top: 1px solid var(--color-rule-light);
+}
+
+.hairline-b {
+  border-bottom: 1px solid var(--color-rule-light);
+}
+
+.hairline-dark-t {
+  border-top: 1px solid var(--color-rule-dark);
+}
+
+.hairline-dark-b {
+  border-bottom: 1px solid var(--color-rule-dark);
+}
+
+/* Subtle grid treatments for selected technical visuals */
+.bg-architectural-grid {
+  background-image:
+    linear-gradient(to right, rgba(23, 25, 29, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(23, 25, 29, 0.035) 1px, transparent 1px);
+  background-size: 72px 72px;
+}
+
+.bg-architectural-grid-dark {
+  background-image:
+    linear-gradient(to right, rgba(245, 245, 240, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(245, 245, 240, 0.05) 1px, transparent 1px);
+  background-size: 72px 72px;
+}
