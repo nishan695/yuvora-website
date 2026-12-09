@@ -1,3 +1,8 @@
+import nishanPhoto from '../components/image/nishan.webp';
+import sanjogPhoto from '../components/image/sanjog.webp';
+import ganeshPhoto from '../components/image/ganesh.webp';
+import aadarshPhoto from '../components/image/aadarsh.webp';
+
 export const FOUNDERS = [
   {
     id: 'nishan-singh',
@@ -5,8 +10,8 @@ export const FOUNDERS = [
     designation: 'Founder & Frontend Developer',
     biography:
       "Nishan's role at YUVORA TECH is focused on frontend development and product interfaces.",
-    photoUrl: null,
-    photoAlt: null,
+    photoUrl: nishanPhoto,
+    photoAlt: 'Nishan Singh, Founder and Frontend Developer',
     linkedinUrl: null,
   },
   {
@@ -15,8 +20,8 @@ export const FOUNDERS = [
     designation: 'Founder & Project Manager',
     biography:
       'Sanjog coordinates project work and brings a project-management perspective to the founding team.',
-    photoUrl: null,
-    photoAlt: null,
+    photoUrl: sanjogPhoto,
+    photoAlt: 'Sanjog Pathak, Founder and Project Manager',
     linkedinUrl: null,
   },
   {
@@ -25,8 +30,8 @@ export const FOUNDERS = [
     designation: 'Founder & Frontend Developer',
     biography:
       'Ganesh contributes to frontend development across YUVORA TECH’s software products.',
-    photoUrl: null,
-    photoAlt: null,
+    photoUrl: ganeshPhoto,
+    photoAlt: 'Ganesh Nepali, Founder and Frontend Developer',
     linkedinUrl: null,
   },
   {
@@ -35,8 +40,8 @@ export const FOUNDERS = [
     designation: 'Founder & Backend Developer',
     biography:
       'Aadarsh contributes to backend development as YUVORA TECH builds its software products.',
-    photoUrl: null,
-    photoAlt: null,
+    photoUrl: aadarshPhoto,
+    photoAlt: 'Aadarsh Chaudhary, Founder and Backend Developer',
     linkedinUrl: null,
   },
 ];
