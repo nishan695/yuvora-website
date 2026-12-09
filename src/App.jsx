@@ -10,7 +10,7 @@ import { ContactPage } from './pages/ContactPage';
 export function App() {
   return (
     <MotionConfig reducedMotion="user">
-      <BrowserRouter>
+      <BrowserRouter basename={import.meta.env.BASE_URL}>
         <PageShell>
           <Routes>
             <Route path="/" element={<HomePage />} />
