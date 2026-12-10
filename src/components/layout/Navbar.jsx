@@ -12,7 +12,7 @@ export function Navbar() {
   return (
     <header className="sticky top-0 z-40 border-b border-[var(--color-rule-light)] bg-[var(--color-paper)]">
       <GridContainer>
-        <div className="flex h-16 items-center justify-between lg:h-[72px]">
+        <div className="flex h-24 items-center justify-between lg:h-[100px]">
           <NavLink
             to="/"
             onClick={() => setMobileOpen(false)}
@@ -22,7 +22,7 @@ export function Navbar() {
             <img
               src="favicon.png"
               alt="YUVORA TECH"
-              className="h-[48px] w-auto object-contain object-left"
+              className="block h-auto w-[220px] max-w-none shrink-0 object-contain object-left sm:w-[230px] lg:w-[280px]"
             />
           </NavLink>
 
