@@ -2,7 +2,6 @@ import { useState } from 'react';
 import { NavLink } from 'react-router-dom';
 import { ArrowUpRight, Menu, X } from 'lucide-react';
 import { AnimatePresence, motion } from 'framer-motion';
-import { BrandMark } from '../ui/BrandMark';
 import { GridContainer } from './GridContainer';
 import { COMPANY_INFO, NAVIGATION_LINKS } from '../../data/company';
 import { EASE_ARCHITECTURAL } from '../motion/motionConfig';
@@ -20,7 +19,11 @@ export function Navbar() {
             className="focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-cobalt)]"
             aria-label="Yuvora Tech Home"
           >
-            <BrandMark theme="light" />
+            <img
+              src="favicon.png"
+              alt="YUVORA TECH"
+              className="h-[48px] w-auto object-contain object-left"
+            />
           </NavLink>
 
           <nav className="hidden h-full items-center gap-6 lg:flex xl:gap-9" aria-label="Primary">
