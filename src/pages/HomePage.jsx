@@ -20,7 +20,7 @@ export function HomePage() {
             <div className="lg:col-span-7">
               <Reveal>
                 <p className="flex items-center gap-3 font-mono text-[11px] uppercase tracking-[0.14em] text-[var(--color-slate-muted)]">
-                  <span className="h-px w-8 bg-[var(--color-cobalt)]" />
+                  <span className="h-px w-8 bg-[var(--color-brand)]" />
                   Technology company · Nepal
                 </p>
               </Reveal>
@@ -55,7 +55,7 @@ export function HomePage() {
               >
                 <div className="absolute inset-y-0 right-[18%] w-px bg-white/15" aria-hidden="true" />
                 <div className="absolute right-8 top-[27%] h-28 w-28 border border-white/20 sm:right-12 sm:h-36 sm:w-36" aria-hidden="true" />
-                <div className="absolute right-16 top-[37%] h-10 w-10 bg-[var(--color-cobalt)] transition-transform duration-300 group-hover:translate-x-2 group-hover:-translate-y-2 sm:right-24 sm:top-[40%] sm:h-14 sm:w-14" aria-hidden="true" />
+                <div className="absolute right-16 top-[37%] h-10 w-10 bg-[var(--color-brand)] transition-transform duration-300 group-hover:translate-x-2 group-hover:-translate-y-2 sm:right-24 sm:top-[40%] sm:h-14 sm:w-14" aria-hidden="true" />
 
                 <div className="relative z-10 flex items-center justify-between gap-4">
                   <span className="font-mono text-[11px] text-[var(--color-slate-on-dark)]">
@@ -75,7 +75,7 @@ export function HomePage() {
                   <p className="mt-2 font-[var(--font-display)] text-[34px] font-semibold uppercase leading-none tracking-[-0.04em] sm:text-[42px]">
                     YUVORA
                   </p>
-                  <p className="mt-1 font-[var(--font-display)] text-[76px] font-bold uppercase leading-[0.9] tracking-[-0.065em] text-[var(--color-cobalt)] sm:text-[96px]">
+                  <p className="mt-1 font-[var(--font-display)] text-[76px] font-bold uppercase leading-[0.9] tracking-[-0.065em] text-[var(--color-brand)] sm:text-[96px]">
                     POS
                   </p>
                 </div>
@@ -88,7 +88,7 @@ export function HomePage() {
       <section className="bg-white">
         <GridContainer className="py-16 sm:py-20 lg:py-24">
           <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-start">
-            <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-[var(--color-cobalt)] lg:col-span-3">
+            <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-[var(--color-brand-strong)] lg:col-span-3">
               About Yuvora Tech
             </p>
             <div className="lg:col-span-8 lg:col-start-5">
@@ -102,7 +102,7 @@ export function HomePage() {
               </p>
               <Link
                 to="/company"
-                className="mt-6 inline-flex items-center gap-2 font-sans text-[14px] font-semibold text-[var(--color-charcoal)] hover:text-[var(--color-cobalt)]"
+                className="mt-6 inline-flex items-center gap-2 font-sans text-[14px] font-semibold text-[var(--color-charcoal)] hover:text-[var(--color-brand-strong)]"
               >
                 Learn about us <ArrowRight size={16} aria-hidden="true" />
               </Link>
@@ -126,11 +126,11 @@ export function HomePage() {
                   to="/services"
                   className="group grid grid-cols-1 gap-4 py-7 transition-colors hover:bg-white/70 sm:gap-6 sm:py-8 lg:grid-cols-12 lg:items-center lg:px-4"
                 >
-                  <span className="font-mono text-[12px] text-[var(--color-cobalt)] lg:col-span-1">
+                  <span className="font-mono text-[12px] text-[var(--color-brand-strong)] lg:col-span-1">
                     0{index + 1}
                   </span>
                   <div className="lg:col-span-4">
-                    <h3 className="text-[20px] font-semibold text-[var(--color-charcoal)] transition-colors group-hover:text-[var(--color-cobalt)] sm:text-[22px]">
+                    <h3 className="text-[20px] font-semibold text-[var(--color-charcoal)] transition-colors group-hover:text-[var(--color-brand-strong)] sm:text-[22px]">
                       {service.title}
                     </h3>
                     <p className="mt-1 text-[13px] text-[var(--color-slate-muted)]">
@@ -143,7 +143,7 @@ export function HomePage() {
                   <ArrowRight
                     size={17}
                     strokeWidth={1.6}
-                    className="hidden text-[var(--color-slate-muted)] transition-transform group-hover:translate-x-1 group-hover:text-[var(--color-cobalt)] lg:col-span-1 lg:block"
+                    className="hidden text-[var(--color-slate-muted)] transition-transform group-hover:translate-x-1 group-hover:text-[var(--color-brand-strong)] lg:col-span-1 lg:block"
                     aria-hidden="true"
                   />
                 </Link>
@@ -190,7 +190,7 @@ export function HomePage() {
         <GridContainer className="py-20 sm:py-24 lg:py-28">
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-12">
             <div className="lg:col-span-4">
-              <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-[var(--color-cobalt)]">
+              <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-[var(--color-brand-strong)]">
                 Our approach
               </p>
               <h2 className="mt-4 text-[32px] font-semibold leading-[1.08] tracking-[-0.035em] text-[var(--color-charcoal)] sm:text-[40px]">
@@ -203,7 +203,7 @@ export function HomePage() {
                   key={principle.index}
                   className="py-6 md:px-6 md:py-7 md:first:pl-0 md:last:pr-0"
                 >
-                  <span className="font-mono text-[11px] text-[var(--color-cobalt)]">
+                  <span className="font-mono text-[11px] text-[var(--color-brand-strong)]">
                     {principle.index}
                   </span>
                   <h3 className="mt-3 text-[18px] font-semibold text-[var(--color-charcoal)]">
@@ -223,7 +223,7 @@ export function HomePage() {
         <GridContainer className="py-14 sm:py-16">
           <div className="grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-center">
             <div className="lg:col-span-8">
-              <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-[var(--color-cobalt)]">
+              <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-[var(--color-brand-strong)]">
                 Selected work
               </p>
               <h2 className="mt-3 text-[26px] font-semibold leading-tight tracking-[-0.03em] text-[var(--color-charcoal)] sm:text-[32px]">

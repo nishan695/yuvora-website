@@ -22,7 +22,7 @@ export function ServicesPage() {
       <section id="service-list" className="bg-white">
         <GridContainer className="py-16 sm:py-20 lg:py-24">
           <div className="max-w-2xl">
-            <p className="font-mono text-[15px] uppercase tracking-[0.14em] text-[var(--color-cobalt)]">
+            <p className="font-mono text-[15px] uppercase tracking-[0.14em] text-[var(--color-brand-strong)]">
               What we do
             </p>
             <h2 className="mt-4 text-[32px] font-semibold leading-[1.08] tracking-[-0.035em] text-[var(--color-charcoal)] sm:text-[40px]">
@@ -35,7 +35,7 @@ export function ServicesPage() {
               <Reveal key={service.id} className="py-9 sm:py-12">
                 <article className="grid grid-cols-1 gap-7 lg:grid-cols-12 lg:gap-8">
                   <div className="lg:col-span-3">
-                    <span className="font-mono text-[15px] text-[var(--color-cobalt)]">
+                    <span className="font-mono text-[15px] text-[var(--color-brand-strong)]">
                       0{index + 1}
                     </span>
                     <h3 className="mt-3 text-[24px] font-semibold leading-tight tracking-[-0.025em] text-[var(--color-charcoal)] sm:text-[28px]">

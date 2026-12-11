@@ -39,7 +39,7 @@ export function ContactPage() {
                 </p>
                 <a
                   href={`mailto:${COMPANY_INFO.contactEmail}`}
-                  className="mt-2 inline-block text-[16px] font-semibold text-[var(--color-charcoal)] hover:text-[var(--color-cobalt)]"
+                  className="mt-2 inline-block text-[16px] font-semibold text-[var(--color-charcoal)] hover:text-[var(--color-brand-strong)]"
                 >
                   {COMPANY_INFO.contactEmail}
                 </a>
@@ -82,7 +82,7 @@ export function ContactPage() {
                       autoComplete="name"
                       required
                       placeholder="Full name"
-                      className="mt-2 w-full border border-[var(--color-rule-strong)] bg-white px-4 py-3 text-[15px] text-[var(--color-charcoal)] outline-none transition-colors focus:border-[var(--color-cobalt)]"
+                      className="mt-2 w-full border border-[var(--color-rule-strong)] bg-white px-4 py-3 text-[15px] text-[var(--color-charcoal)] outline-none transition-colors focus:border-[var(--color-brand)]"
                     />
                   </div>
                   <div>
@@ -99,7 +99,7 @@ export function ContactPage() {
                       autoComplete="email"
                       required
                       placeholder="name@company.com"
-                      className="mt-2 w-full border border-[var(--color-rule-strong)] bg-white px-4 py-3 text-[15px] text-[var(--color-charcoal)] outline-none transition-colors focus:border-[var(--color-cobalt)]"
+                      className="mt-2 w-full border border-[var(--color-rule-strong)] bg-white px-4 py-3 text-[15px] text-[var(--color-charcoal)] outline-none transition-colors focus:border-[var(--color-brand)]"
                     />
                   </div>
                 </div>
@@ -114,7 +114,7 @@ export function ContactPage() {
                   <select
                     id="contact-scope"
                     name="scope"
-                    className="mt-2 w-full border border-[var(--color-rule-strong)] bg-white px-4 py-3 text-[15px] text-[var(--color-charcoal)] outline-none transition-colors focus:border-[var(--color-cobalt)]"
+                    className="mt-2 w-full border border-[var(--color-rule-strong)] bg-white px-4 py-3 text-[15px] text-[var(--color-charcoal)] outline-none transition-colors focus:border-[var(--color-brand)]"
                   >
                     <option value="Software development">Software development</option>
                     <option value="IT solutions">IT solutions</option>
@@ -136,7 +136,7 @@ export function ContactPage() {
                     rows={6}
                     required
                     placeholder="Describe the business need or technology challenge."
-                    className="mt-2 w-full border border-[var(--color-rule-strong)] bg-white px-4 py-3 text-[15px] leading-[1.6] text-[var(--color-charcoal)] outline-none transition-colors focus:border-[var(--color-cobalt)]"
+                    className="mt-2 w-full border border-[var(--color-rule-strong)] bg-white px-4 py-3 text-[15px] leading-[1.6] text-[var(--color-charcoal)] outline-none transition-colors focus:border-[var(--color-brand)]"
                   />
                 </div>
 

@@ -51,7 +51,7 @@ export function ProductMockupFrame({ product, theme = 'light' }) {
                 product functionality.
               </p>
             </div>
-            <span className="hidden h-12 w-12 shrink-0 bg-[var(--color-cobalt)] sm:block" aria-hidden="true" />
+            <span className="hidden h-12 w-12 shrink-0 bg-[var(--color-brand)] sm:block" aria-hidden="true" />
           </div>
         </div>
       )}

@@ -16,7 +16,7 @@ export function Navbar() {
           <NavLink
             to="/"
             onClick={() => setMobileOpen(false)}
-            className="focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-cobalt)]"
+            className="focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-brand)]"
             aria-label="Yuvora Tech Home"
           >
             <img
@@ -46,7 +46,7 @@ export function Navbar() {
                       <motion.span
                         layoutId="nav-active-rule"
                         transition={{ duration: 0.35, ease: EASE_ARCHITECTURAL }}
-                        className="absolute right-0 bottom-0 left-0 h-[2px] bg-[var(--color-cobalt)]"
+                        className="absolute right-0 bottom-0 left-0 h-[2px] bg-[var(--color-brand)]"
                       />
                     )}
                   </>
@@ -57,12 +57,12 @@ export function Navbar() {
 
           <div className="hidden items-center gap-5 lg:flex">
             <span className="hidden font-mono text-[10px] tracking-[0.12em] uppercase text-[var(--color-slate-muted)] xl:inline-flex xl:items-center xl:gap-2">
-              <span className="h-1.5 w-1.5 bg-[var(--color-cobalt)]" />
+              <span className="h-1.5 w-1.5 bg-[var(--color-brand)]" />
               {COMPANY_INFO.origin}
             </span>
             <NavLink
               to="/contact"
-              className="group inline-flex items-center gap-2 border border-[var(--color-charcoal)] bg-[var(--color-charcoal)] px-4 py-2.5 font-sans text-[13px] font-semibold text-[var(--color-paper)] transition-colors duration-200 hover:border-[var(--color-cobalt)] hover:bg-[var(--color-cobalt)] rounded-[2px]"
+              className="group inline-flex items-center gap-2 border border-[var(--color-charcoal)] bg-[var(--color-charcoal)] px-4 py-2.5 font-sans text-[13px] font-semibold text-[var(--color-paper)] transition-colors duration-200 hover:border-[var(--color-brand-strong)] hover:bg-[var(--color-brand-strong)] rounded-[2px]"
             >
               <span>Contact us</span>
               <ArrowUpRight
@@ -105,7 +105,7 @@ export function Navbar() {
                     onClick={() => setMobileOpen(false)}
                     className={({ isActive }) =>
                       `py-4 font-sans text-[15px] font-medium ${
-                        isActive ? 'text-[var(--color-cobalt)]' : 'text-[var(--color-charcoal)]'
+                        isActive ? 'text-[var(--color-brand-strong)]' : 'text-[var(--color-charcoal)]'
                       }`
                     }
                   >

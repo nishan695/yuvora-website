@@ -27,7 +27,7 @@ export function ClosingCTABand({
           <div className="lg:col-span-8">
             <p
               className={`font-mono text-[11px] uppercase tracking-[0.16em] ${
-                isDark ? 'text-[var(--color-cobalt-bright)]' : 'text-[var(--color-cobalt)]'
+                isDark ? 'text-[var(--color-brand)]' : 'text-[var(--color-brand-strong)]'
               }`}
             >
               {kicker}

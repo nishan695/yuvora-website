@@ -27,7 +27,7 @@ export function CompanyPage() {
         <GridContainer className="py-16 sm:py-20 lg:py-24">
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-12">
             <div className="lg:col-span-4">
-              <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-[var(--color-cobalt)]">
+              <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-[var(--color-brand-strong)]">
                 Who we are
               </p>
               <h2 className="mt-4 text-[30px] font-semibold leading-[1.08] tracking-[-0.035em] text-[var(--color-charcoal)] sm:text-[38px]">
@@ -56,7 +56,7 @@ export function CompanyPage() {
           />
 
           <div className="mt-10 grid grid-cols-1 gap-8 md:grid-cols-2">
-            <Reveal className="border-t-2 border-[var(--color-cobalt)] pt-5">
+            <Reveal className="border-t-2 border-[var(--color-brand)] pt-5">
               <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-[var(--color-slate-muted)]">
                 Our mission
               </p>
@@ -87,7 +87,7 @@ export function CompanyPage() {
           <div className="mt-10 divide-y divide-[var(--color-rule-light)] border-y border-[var(--color-rule-light)] md:grid md:grid-cols-3 md:divide-x md:divide-y-0">
             {COMPANY_INFO.principles.map((principle) => (
               <Reveal key={principle.index} className="py-6 md:px-6 md:py-7 md:first:pl-0 md:last:pr-0">
-                <span className="font-mono text-[11px] text-[var(--color-cobalt)]">
+                <span className="font-mono text-[11px] text-[var(--color-brand-strong)]">
                   {principle.index}
                 </span>
                 <h3 className="mt-3 text-[19px] font-semibold text-[var(--color-charcoal)]">
@@ -136,7 +136,7 @@ export function CompanyPage() {
                           />
                           <span
                             aria-hidden="true"
-                            className="font-display text-[64px] font-semibold tracking-[-0.06em] text-[var(--color-cobalt)]/35 transition-transform duration-300 motion-safe:group-hover:scale-105 sm:text-[72px]"
+                            className="font-display text-[64px] font-semibold tracking-[-0.06em] text-[var(--color-brand)]/35 transition-transform duration-300 motion-safe:group-hover:scale-105 sm:text-[72px]"
                           >
                             {getFounderInitials(founder.name)}
                           </span>
@@ -153,7 +153,7 @@ export function CompanyPage() {
                       <h3 className="font-display text-[21px] font-semibold tracking-[-0.03em] text-[var(--color-charcoal)]">
                         {founder.name}
                       </h3>
-                      <p className="mt-1 font-mono text-[10px] uppercase leading-[1.6] tracking-[0.08em] text-[var(--color-cobalt)]">
+                      <p className="mt-1 font-mono text-[10px] uppercase leading-[1.6] tracking-[0.08em] text-[var(--color-brand-strong)]">
                         {founder.designation}
                       </p>
                       <p className="mt-3 text-[14px] leading-[1.7] text-[var(--color-slate-muted)]">
@@ -164,7 +164,7 @@ export function CompanyPage() {
                           href={founder.linkedinUrl}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="mt-4 inline-flex text-[13px] font-semibold text-[var(--color-charcoal)] transition-colors hover:text-[var(--color-cobalt)]"
+                          className="mt-4 inline-flex text-[13px] font-semibold text-[var(--color-charcoal)] transition-colors hover:text-[var(--color-brand-strong)]"
                         >
                           LinkedIn
                           <span className="sr-only"> profile for {founder.name}</span>

@@ -1,8 +1,9 @@
 @import 'tailwindcss';
+@source not "../../dist";
 
 @theme {
   --color-paper: #f5f5f0;
-  --color-paper-muted: #e5eaf5;
+  --color-paper-muted: #e9eee8;
   --color-paper-pure: #ffffff;
 
   --color-charcoal: #17191d;
@@ -13,10 +14,9 @@
   --color-slate-subtle: #68717d;
   --color-slate-on-dark: #d3d7de;
 
-  --color-cobalt: #315be8;
-  --color-cobalt-hover: #284dc9;
-  --color-cobalt-bright: #315be8;
-  --color-cobalt-tint: #e5eaf5;
+  --color-brand: #16a34a;
+  --color-brand-strong: #147a38;
+  --color-brand-hover: #166534;
 
   --color-rule-light: rgba(23, 25, 29, 0.14);
   --color-rule-strong: rgba(23, 25, 29, 0.26);

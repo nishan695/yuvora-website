@@ -1,5 +1,4 @@
 import { Link } from 'react-router-dom';
-import { BrandMark } from '../ui/BrandMark';
 import { GridContainer } from './GridContainer';
 import { COMPANY_INFO, NAVIGATION_LINKS } from '../../data/company';
 
@@ -11,11 +10,17 @@ export function Footer() {
       <GridContainer className="py-16 lg:py-20">
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-12">
           <div className="lg:col-span-6">
-            <BrandMark theme="dark" />
+            <div className="w-fit max-w-full bg-[var(--color-paper)] p-1.5">
+              <img
+                src={`${import.meta.env.BASE_URL}yuvora-logo.png`}
+                alt="YUVORA TECH — Where Ideas Become Innovation"
+                className="block h-auto w-[300px] max-w-full object-contain"
+              />
+            </div>
             <p className="mt-5 max-w-sm text-[14px] leading-[1.7] text-[var(--color-slate-on-dark)]">
               {COMPANY_INFO.summary}
             </p>
-            <p className="mt-4 font-mono text-[11px] uppercase tracking-[0.12em] text-[var(--color-cobalt-bright)]">
+            <p className="mt-4 font-mono text-[11px] uppercase tracking-[0.12em] text-[var(--color-brand)]">
               {COMPANY_INFO.origin} · {COMPANY_INFO.timezone}
             </p>
           </div>
@@ -30,7 +35,7 @@ export function Footer() {
                   <li key={item.to}>
                     <Link
                       to={item.to}
-                      className="text-[14px] text-[var(--color-paper)]/85 transition-colors hover:text-[var(--color-cobalt-bright)]"
+                      className="text-[14px] text-[var(--color-paper)]/85 transition-colors hover:text-[var(--color-brand)]"
                     >
                       {item.label}
                     </Link>
@@ -45,7 +50,7 @@ export function Footer() {
               </p>
               <ul className="mt-4 space-y-2.5 text-[14px] text-[var(--color-paper)]/85">
                 <li>
-                  <Link to="/company" className="hover:text-[var(--color-cobalt-bright)]">
+                  <Link to="/company" className="hover:text-[var(--color-brand)]">
                     About Yuvora Tech
                   </Link>
                 </li>
@@ -58,7 +63,7 @@ export function Footer() {
               </p>
               <ul className="mt-4 space-y-2.5 font-mono text-[12px] text-[var(--color-paper)]/85">
                 <li>
-                  <Link to="/contact" className="hover:text-[var(--color-cobalt-bright)]">
+                  <Link to="/contact" className="hover:text-[var(--color-brand)]">
                     {COMPANY_INFO.contactEmail}
                   </Link>
                 </li>

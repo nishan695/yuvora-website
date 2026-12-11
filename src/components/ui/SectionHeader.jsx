@@ -20,7 +20,7 @@ export function SectionHeader({
           {index && (
             <span
               className={`font-mono text-[11px] font-medium tracking-[0.12em] tabular-nums ${
-                isDark ? 'text-[var(--color-cobalt-bright)]' : 'text-[var(--color-cobalt)]'
+                isDark ? 'text-[var(--color-brand)]' : 'text-[var(--color-brand-strong)]'
               }`}
             >
               [{index}]

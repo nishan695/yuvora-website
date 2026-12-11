@@ -40,7 +40,7 @@ export function PageHero({
                     : 'border-[var(--color-rule-light)] bg-[var(--color-paper-pure)]/90'
                 }`}
               >
-                <span className="h-1.5 w-1.5 bg-[var(--color-cobalt)]" />
+                <span className="h-1.5 w-1.5 bg-[var(--color-brand)]" />
                 <span
                   className={`font-mono text-[10px] uppercase tracking-[0.16em] ${
                     isDark ? 'text-[var(--color-slate-on-dark)]' : 'text-[var(--color-slate-muted)]'

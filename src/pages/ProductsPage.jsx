@@ -26,7 +26,7 @@ export function ProductsPage() {
             <Reveal key={product.id}>
               <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-start lg:gap-12">
                 <div className="lg:col-span-4">
-                  <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-[var(--color-cobalt)]">
+                  <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-[var(--color-brand-strong)]">
                     {product.status}
                   </p>
                   <h2 className="mt-3 text-[34px] font-bold leading-none tracking-[-0.04em] text-[var(--color-charcoal)] sm:text-[42px]">
