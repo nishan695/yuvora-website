@@ -10,7 +10,7 @@ export const SOCIAL_LINKS = {
   instagram: 'https://www.instagram.com/yuvora_tech/',
   tiktok: 'https://www.tiktok.com/@yuvora.tech',
   whatsapp: 'https://wa.me/9779765860097',
-  linkedin: null, // Unconfigured until official company profile is provided
+  linkedin: 'https://www.linkedin.com/company/yuvora-tech/',
 };
 
 export const COMPANY_INFO = {
