@@ -52,7 +52,7 @@ export function PageHero({
             </Reveal>
 
             <h1
-              className={`type-h1 mt-5 ${
+              className={`type-h1 mt-4 ${
                 isDark ? 'text-[var(--color-paper)]' : 'text-[var(--color-charcoal)]'
               }`}
             >
@@ -66,7 +66,7 @@ export function PageHero({
             {summary && (
               <Reveal delay={0.2}>
                 <p
-                  className={`type-lead mt-5 max-w-2xl ${
+                  className={`type-lead mt-4 max-w-2xl ${
                     isDark ? 'text-[var(--color-slate-on-dark)]' : 'text-[var(--color-slate-muted)]'
                   }`}
                 >

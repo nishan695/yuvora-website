@@ -12,7 +12,7 @@ export function Navbar() {
   return (
     <header className="sticky top-0 z-40 border-b border-[var(--color-rule-light)] bg-[var(--color-paper)]">
       <GridContainer>
-        <div className="flex h-16 items-center justify-between sm:h-20">
+        <div className="flex h-16 items-center justify-between sm:h-18">
           <NavLink
             to="/"
             onClick={() => setMobileOpen(false)}
@@ -55,7 +55,7 @@ export function Navbar() {
             ))}
           </nav>
 
-          <div className="hidden items-center gap-5 lg:flex">
+          <div className="hidden items-center gap-4 lg:flex">
             <span className="hidden text-[13px] font-normal text-[var(--color-slate-muted)] xl:inline-flex xl:items-center xl:gap-2">
               <span className="h-1.5 w-1.5 bg-[var(--color-brand)]" aria-hidden="true" />
               {COMPANY_INFO.origin}
@@ -104,7 +104,7 @@ export function Navbar() {
                     to={item.to}
                     onClick={() => setMobileOpen(false)}
                     className={({ isActive }) =>
-                      `py-3.5 font-sans text-[15px] font-medium ${
+                      `py-3 font-sans text-[14px] font-medium ${
                         isActive ? 'text-[var(--color-brand-strong)]' : 'text-[var(--color-charcoal)]'
                       }`
                     }

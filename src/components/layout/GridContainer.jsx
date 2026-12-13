@@ -4,7 +4,7 @@
 export function GridContainer({ children, className = '', as: Component = 'div' }) {
   return (
     <Component
-      className={`mx-auto w-full max-w-[var(--spacing-container)] px-5 sm:px-8 lg:px-12 ${className}`}
+      className={`mx-auto w-full max-w-[var(--spacing-container)] px-4 sm:px-6 lg:px-10 ${className}`}
     >
       {children}
     </Component>

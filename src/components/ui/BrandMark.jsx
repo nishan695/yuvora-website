@@ -5,7 +5,7 @@ export function BrandMark({ theme = 'light', compact = false }) {
   const isDark = theme === 'dark';
 
   return (
-    <span className="inline-flex items-center gap-3.5 select-none">
+    <span className="inline-flex items-center gap-4 select-none">
       <img
         src="/favicon.png"
         alt=""
@@ -15,7 +15,7 @@ export function BrandMark({ theme = 'light', compact = false }) {
       />
 
       <span className="flex flex-col leading-none">
-        <span className="flex items-baseline gap-1.5">
+        <span className="flex items-baseline gap-2">
           <span
             className={`font-[var(--font-display)] text-[15px] font-semibold tracking-[0.07em] uppercase ${
               isDark ? 'text-[var(--color-paper)]' : 'text-[var(--color-charcoal)]'

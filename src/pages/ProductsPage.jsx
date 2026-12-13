@@ -44,7 +44,7 @@ export function ProductsPage() {
                       <dt className="text-[13px] font-semibold text-[var(--color-slate-muted)]">
                         Purpose
                       </dt>
-                      <dd className="type-supporting mt-1.5 text-[var(--color-charcoal)]">
+                      <dd className="type-supporting mt-2 text-[var(--color-charcoal)]">
                         {product.purpose}
                       </dd>
                     </div>
@@ -52,7 +52,7 @@ export function ProductsPage() {
                       <dt className="text-[13px] font-semibold text-[var(--color-slate-muted)]">
                         Intended audience
                       </dt>
-                      <dd className="type-supporting mt-1.5 text-[var(--color-charcoal)]">
+                      <dd className="type-supporting mt-2 text-[var(--color-charcoal)]">
                         {product.audience}
                       </dd>
                     </div>

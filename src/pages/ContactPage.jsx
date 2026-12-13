@@ -33,8 +33,8 @@ export function ContactPage() {
 
       <section className="bg-white">
         <GridContainer className="section-y-compact">
-          <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-start lg:gap-12">
-            <aside className="space-y-6 lg:col-span-5">
+          <div className="grid grid-cols-1 gap-8 lg:grid-cols-2 lg:items-start lg:gap-10 xl:gap-12">
+            <aside className="space-y-6">
               <div>
                 <p className="type-eyebrow text-[var(--color-brand-strong)]">
                   Direct channels
@@ -50,12 +50,12 @@ export function ContactPage() {
 
               <div className="divide-y divide-[var(--color-rule-light)] border-y border-[var(--color-rule-light)]">
                 <div className="py-4">
-                  <p className="text-[13px] font-medium text-[var(--color-slate-muted)]">
+                  <p className="text-[14px] font-medium text-[var(--color-slate-muted)]">
                     Email
                   </p>
                   <a
                     href={`mailto:${COMPANY_INFO.contactEmail}`}
-                    className="mt-1.5 inline-flex items-center gap-2.5 break-all text-[15px] font-medium text-[var(--color-charcoal)] transition-colors hover:text-[var(--color-brand-strong)]"
+                    className="mt-2 inline-flex items-center gap-3 break-all text-[16px] font-medium text-[var(--color-charcoal)] transition-colors hover:text-[var(--color-brand-strong)]"
                   >
                     <Mail size={16} strokeWidth={1.75} className="shrink-0 text-[var(--color-brand-strong)]" />
                     <span>{COMPANY_INFO.contactEmail}</span>
@@ -63,12 +63,12 @@ export function ContactPage() {
                 </div>
 
                 <div className="py-4">
-                  <p className="text-[13px] font-medium text-[var(--color-slate-muted)]">
+                  <p className="text-[14px] font-medium text-[var(--color-slate-muted)]">
                     Phone
                   </p>
                   <a
                     href={COMPANY_INFO.phoneHref}
-                    className="mt-1.5 inline-flex items-center gap-2.5 text-[15px] font-medium text-[var(--color-charcoal)] transition-colors hover:text-[var(--color-brand-strong)]"
+                    className="mt-2 inline-flex items-center gap-3 text-[16px] font-medium text-[var(--color-charcoal)] transition-colors hover:text-[var(--color-brand-strong)]"
                   >
                     <Phone size={15} strokeWidth={1.75} className="shrink-0 text-[var(--color-brand-strong)]" />
                     <span>{COMPANY_INFO.phone}</span>
@@ -76,10 +76,10 @@ export function ContactPage() {
                 </div>
 
                 <div className="py-4">
-                  <p className="text-[13px] font-medium text-[var(--color-slate-muted)]">
+                  <p className="text-[14px] font-medium text-[var(--color-slate-muted)]">
                     Location
                   </p>
-                  <div className="mt-1.5 flex items-center gap-2.5 text-[15px] font-medium text-[var(--color-charcoal)]">
+                  <div className="mt-2 flex items-center gap-3 text-[16px] font-medium text-[var(--color-charcoal)]">
                     <MapPin size={15} strokeWidth={1.75} className="shrink-0 text-[var(--color-brand-strong)]" />
                     <span>{COMPANY_INFO.location}</span>
                   </div>
@@ -96,7 +96,7 @@ export function ContactPage() {
                     href={COMPANY_INFO.whatsappHref}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="group mt-2.5 inline-flex items-center gap-2 rounded-[2px] border border-[var(--color-brand-strong)] bg-[var(--color-brand-strong)] px-4 py-2.5 font-sans text-[14px] font-medium text-white transition-colors hover:bg-[var(--color-brand-hover)]"
+                    className="group mt-3 inline-flex items-center gap-2 rounded-[2px] border border-[var(--color-brand-strong)] bg-[var(--color-brand-strong)] px-4 py-3 font-sans text-[14px] font-medium text-white transition-colors hover:bg-[var(--color-brand-hover)]"
                   >
                     <MessageCircle size={15} strokeWidth={1.75} />
                     <span>Chat on WhatsApp</span>
@@ -109,25 +109,25 @@ export function ContactPage() {
                 </div>
 
                 <div className="py-4">
-                  <p className="text-[13px] font-medium text-[var(--color-slate-muted)]">
+                  <p className="text-[14px] font-medium text-[var(--color-slate-muted)]">
                     Social channels
                   </p>
-                  <SocialLinks showLabels className="mt-2.5" />
+                  <SocialLinks showLabels className="mt-3" />
                 </div>
               </div>
             </aside>
 
-            <div className="border border-[var(--color-rule-light)] bg-[var(--color-paper)]/55 p-6 sm:p-8 lg:col-span-7">
+            <div className="border border-[var(--color-rule-light)] bg-[var(--color-paper)]/55 p-6 sm:p-8">
               <h2 className="type-h3 text-[var(--color-charcoal)]">
                 Send an inquiry
               </h2>
-              <p className="type-supporting mt-1.5 text-[var(--color-slate-muted)]">
+              <p className="type-supporting mt-2 text-[var(--color-slate-muted)]">
                 Submitting opens your email app pre-filled with your message details so you can
                 review and send directly.
               </p>
 
               <form onSubmit={handleSubmit} className="mt-6 space-y-5">
-                <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
+                <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
                   <div>
                     <label
                       htmlFor="contact-name"
@@ -142,7 +142,7 @@ export function ContactPage() {
                       autoComplete="name"
                       required
                       placeholder="Full name"
-                      className="mt-2 w-full rounded-[2px] border border-[var(--color-rule-strong)] bg-white px-4 py-2.5 text-[15px] text-[var(--color-charcoal)] outline-none transition-colors focus:border-[var(--color-brand)]"
+                      className="mt-2 w-full rounded-[2px] border border-[var(--color-rule-strong)] bg-white px-4 py-3 text-[16px] text-[var(--color-charcoal)] outline-none transition-colors focus:border-[var(--color-brand)]"
                     />
                   </div>
                   <div>
@@ -159,7 +159,7 @@ export function ContactPage() {
                       autoComplete="email"
                       required
                       placeholder="you@example.com"
-                      className="mt-2 w-full rounded-[2px] border border-[var(--color-rule-strong)] bg-white px-4 py-2.5 text-[15px] text-[var(--color-charcoal)] outline-none transition-colors focus:border-[var(--color-brand)]"
+                      className="mt-2 w-full rounded-[2px] border border-[var(--color-rule-strong)] bg-white px-4 py-3 text-[16px] text-[var(--color-charcoal)] outline-none transition-colors focus:border-[var(--color-brand)]"
                     />
                   </div>
                 </div>
@@ -174,7 +174,7 @@ export function ContactPage() {
                   <select
                     id="contact-scope"
                     name="scope"
-                    className="mt-2 w-full rounded-[2px] border border-[var(--color-rule-strong)] bg-white px-4 py-2.5 text-[15px] text-[var(--color-charcoal)] outline-none transition-colors focus:border-[var(--color-brand)]"
+                    className="mt-2 w-full rounded-[2px] border border-[var(--color-rule-strong)] bg-white px-4 py-3 text-[16px] text-[var(--color-charcoal)] outline-none transition-colors focus:border-[var(--color-brand)]"
                   >
                     <option value="Software development">Software development</option>
                     <option value="IT solutions">IT solutions</option>
@@ -196,7 +196,7 @@ export function ContactPage() {
                     rows={5}
                     required
                     placeholder="Describe the business need or technology challenge."
-                    className="mt-2 w-full rounded-[2px] border border-[var(--color-rule-strong)] bg-white px-4 py-2.5 text-[15px] leading-[1.6] text-[var(--color-charcoal)] outline-none transition-colors focus:border-[var(--color-brand)]"
+                    className="mt-2 w-full rounded-[2px] border border-[var(--color-rule-strong)] bg-white px-4 py-3 text-[16px] leading-[1.6] text-[var(--color-charcoal)] outline-none transition-colors focus:border-[var(--color-brand)]"
                   />
                 </div>
 

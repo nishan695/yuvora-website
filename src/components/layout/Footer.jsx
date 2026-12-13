@@ -9,10 +9,10 @@ export function Footer() {
 
   return (
     <footer className="border-t border-[var(--color-rule-dark)] bg-[var(--color-charcoal)] text-[var(--color-paper)]">
-      <GridContainer className="py-12 sm:py-16">
-        <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-12">
+      <GridContainer className="py-10 sm:py-12">
+        <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-10">
           <div className="lg:col-span-5">
-            <div className="w-fit max-w-full bg-[var(--color-paper)] p-1.5">
+            <div className="w-fit max-w-full bg-[var(--color-paper)] p-2">
               <img
                 src={`${import.meta.env.BASE_URL}yuvora-logo.png`}
                 alt="YUVORA TECH — Where Ideas Become Innovation"
@@ -35,7 +35,7 @@ export function Footer() {
               <p className="type-eyebrow text-[var(--color-slate-on-dark)]">
                 Navigation
               </p>
-              <ul className="mt-4 space-y-2.5 text-[14px]">
+              <ul className="mt-4 space-y-3 text-[14px]">
                 {NAVIGATION_LINKS.map((item) => (
                   <li key={item.to}>
                     <Link
@@ -53,7 +53,7 @@ export function Footer() {
               <p className="type-eyebrow text-[var(--color-slate-on-dark)]">
                 Company
               </p>
-              <ul className="mt-4 space-y-2.5 text-[14px] text-[var(--color-paper)]/85">
+              <ul className="mt-4 space-y-3 text-[14px] text-[var(--color-paper)]/85">
                 <li>
                   <Link to="/company" className="hover:text-[var(--color-brand)]">
                     About {COMPANY_INFO.name}
@@ -76,13 +76,13 @@ export function Footer() {
               <p className="type-eyebrow text-[var(--color-slate-on-dark)]">
                 Direct contact
               </p>
-              <ul className="mt-4 space-y-3 text-[13px] text-[var(--color-paper)]/85">
+              <ul className="mt-4 space-y-3 text-[14px] text-[var(--color-paper)]/90">
                 <li>
                   <a
                     href={`mailto:${COMPANY_INFO.contactEmail}`}
                     className="inline-flex items-center gap-2 break-all transition-colors hover:text-[var(--color-brand)]"
                   >
-                    <Mail size={14} strokeWidth={1.75} className="shrink-0 text-[var(--color-brand)]" />
+                    <Mail size={15} strokeWidth={1.75} className="shrink-0 text-[var(--color-brand)]" />
                     <span>{COMPANY_INFO.contactEmail}</span>
                   </a>
                 </li>
@@ -91,7 +91,7 @@ export function Footer() {
                     href={COMPANY_INFO.phoneHref}
                     className="inline-flex items-center gap-2 transition-colors hover:text-[var(--color-brand)]"
                   >
-                    <Phone size={14} strokeWidth={1.75} className="shrink-0 text-[var(--color-brand)]" />
+                    <Phone size={15} strokeWidth={1.75} className="shrink-0 text-[var(--color-brand)]" />
                     <span>{COMPANY_INFO.phone}</span>
                   </a>
                 </li>
@@ -103,20 +103,20 @@ export function Footer() {
                     className="inline-flex items-center gap-2 transition-colors hover:text-[var(--color-brand)]"
                   >
                     <MessageCircle
-                      size={14}
+                      size={15}
                       strokeWidth={1.75}
                       className="shrink-0 text-[var(--color-brand)]"
                     />
                     <span>WhatsApp</span>
                   </a>
                 </li>
-                <li className="pt-0.5 text-[var(--color-slate-on-dark)]">{COMPANY_INFO.location}</li>
+                <li className="pt-1 text-[var(--color-slate-on-dark)]">{COMPANY_INFO.location}</li>
               </ul>
             </div>
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col items-start justify-between gap-3 border-t border-[var(--color-rule-dark)] pt-6 text-[13px] text-[var(--color-slate-on-dark)] sm:flex-row sm:items-center">
+        <div className="mt-10 flex flex-col items-start justify-between gap-3 border-t border-[var(--color-rule-dark)] pt-5 text-[13px] text-[var(--color-slate-on-dark)] sm:flex-row sm:items-center">
           <p>&copy; {year} {COMPANY_INFO.name}</p>
           <p>Software products and IT solutions · {COMPANY_INFO.location}</p>
         </div>

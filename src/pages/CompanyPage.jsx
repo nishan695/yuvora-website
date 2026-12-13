@@ -52,7 +52,7 @@ export function CompanyPage() {
               <p className="text-[13px] font-semibold text-[var(--color-slate-muted)]">
                 Our mission
               </p>
-              <p className="type-h3 mt-2.5 max-w-lg text-[var(--color-charcoal)]">
+              <p className="type-h3 mt-3 max-w-lg text-[var(--color-charcoal)]">
                 {COMPANY_INFO.mission}
               </p>
             </Reveal>
@@ -60,7 +60,7 @@ export function CompanyPage() {
               <p className="text-[13px] font-semibold text-[var(--color-slate-muted)]">
                 Our vision
               </p>
-              <p className="type-h3 mt-2.5 max-w-lg text-[var(--color-charcoal)]">
+              <p className="type-h3 mt-3 max-w-lg text-[var(--color-charcoal)]">
                 {COMPANY_INFO.vision}
               </p>
             </Reveal>
@@ -133,7 +133,7 @@ export function CompanyPage() {
                       <p className="type-supporting mt-1 font-medium text-[var(--color-brand-strong)]">
                         {member.designation}
                       </p>
-                      <p className="type-supporting mt-2.5 text-[var(--color-slate-muted)]">
+                      <p className="type-supporting mt-3 text-[var(--color-slate-muted)]">
                         {member.biography}
                       </p>
                     </figcaption>
@@ -160,13 +160,13 @@ export function CompanyPage() {
               <p className="text-[13px] text-[var(--color-slate-on-dark)]">
                 Company
               </p>
-              <p className="type-body mt-1.5 font-medium">{COMPANY_INFO.name}</p>
+              <p className="type-body mt-2 font-medium">{COMPANY_INFO.name}</p>
             </div>
             <div className="border-t border-[var(--color-rule-dark)] pt-4 lg:col-span-3">
               <p className="text-[13px] text-[var(--color-slate-on-dark)]">
                 Local time
               </p>
-              <p className="type-body mt-1.5">{COMPANY_INFO.timezone}</p>
+              <p className="type-body mt-2">{COMPANY_INFO.timezone}</p>
             </div>
           </div>
         </GridContainer>
