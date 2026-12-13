@@ -7,7 +7,7 @@ export const FOUNDERS = [
   {
     id: 'nishan-singh',
     name: 'Nishan Singh',
-    designation: 'Founder & Frontend Developer',
+    designation: 'Co-Founder & Frontend Developer',
     biography:
       'Leads frontend development and user interface engineering at YUVORA TECH, focusing on responsive, dependable web experiences.',
     photoUrl: nishanPhoto,
@@ -17,7 +17,7 @@ export const FOUNDERS = [
   {
     id: 'aadarsh-chaudhary',
     name: 'Aadarsh Chaudhary',
-    designation: 'Founder & Backend Developer',
+    designation: 'Co-Founder & Backend Developer',
     biography:
       'Develops backend services, APIs, and core server-side systems powering YUVORA TECH’s software products and business solutions.',
     photoUrl: aadarshPhoto,
@@ -27,7 +27,7 @@ export const FOUNDERS = [
   {
     id: 'sanjog-pathak',
     name: 'Sanjog Pathak',
-    designation: 'Founder & Project Manager',
+    designation: 'Co-Founder & Project Manager',
     biography:
       'Coordinates project planning, delivery timelines, and cross-team execution across product development and client work.',
     photoUrl: sanjogPhoto,
@@ -37,7 +37,7 @@ export const FOUNDERS = [
   {
     id: 'ganesh-nepali',
     name: 'Ganesh Nepali',
-    designation: 'Founder & Frontend Developer',
+    designation: 'Co-Founder & Frontend Developer',
     biography:
       'Builds frontend interfaces and interactive product workflows across YUVORA TECH’s software products and web platforms.',
     photoUrl: ganeshPhoto,
