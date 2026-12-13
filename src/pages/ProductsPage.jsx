@@ -12,7 +12,7 @@ export function ProductsPage() {
       <PageHero
         kicker="Our first software product"
         titleLines={['Introducing YUVORA POS.']}
-        summary="YUVORA POS is the first proprietary software product from Yuvora Tech. It is intended for businesses with in-person sales workflows; specific industries and capabilities are not yet published."
+        summary="YUVORA POS is the first proprietary software product from YUVORA TECH. It is intended for businesses with in-person sales workflows; specific industries and capabilities are not yet published."
         actions={
           <Button to="/contact" variant="primary">
             Ask about YUVORA POS
@@ -21,38 +21,38 @@ export function ProductsPage() {
       />
 
       <section className="bg-white">
-        <GridContainer className="py-16 sm:py-20 lg:py-24">
+        <GridContainer className="section-y">
           {PRODUCTS.map((product) => (
             <Reveal key={product.id}>
               <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-start lg:gap-12">
                 <div className="lg:col-span-4">
-                  <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-[var(--color-brand-strong)]">
+                  <p className="type-eyebrow text-[var(--color-brand-strong)]">
                     {product.status}
                   </p>
-                  <h2 className="mt-3 text-[34px] font-bold leading-none tracking-[-0.04em] text-[var(--color-charcoal)] sm:text-[42px]">
+                  <h2 className="type-h2 mt-3 text-[var(--color-charcoal)]">
                     {product.name}
                   </h2>
-                  <p className="mt-3 text-[14px] text-[var(--color-slate-muted)]">
+                  <p className="type-supporting mt-2 text-[var(--color-slate-muted)]">
                     {product.category}
                   </p>
-                  <p className="mt-5 text-[16px] leading-[1.7] text-[var(--color-slate-muted)]">
+                  <p className="type-body mt-4 text-[var(--color-slate-muted)]">
                     {product.summary}
                   </p>
 
-                  <dl className="mt-8 divide-y divide-[var(--color-rule-light)] border-y border-[var(--color-rule-light)]">
+                  <dl className="mt-6 divide-y divide-[var(--color-rule-light)] border-y border-[var(--color-rule-light)]">
                     <div className="py-4">
-                      <dt className="font-mono text-[11px] uppercase tracking-[0.12em] text-[var(--color-slate-muted)]">
+                      <dt className="text-[13px] font-semibold text-[var(--color-slate-muted)]">
                         Purpose
                       </dt>
-                      <dd className="mt-2 text-[14px] leading-[1.65] text-[var(--color-charcoal)]">
+                      <dd className="type-supporting mt-1.5 text-[var(--color-charcoal)]">
                         {product.purpose}
                       </dd>
                     </div>
                     <div className="py-4">
-                      <dt className="font-mono text-[11px] uppercase tracking-[0.12em] text-[var(--color-slate-muted)]">
+                      <dt className="text-[13px] font-semibold text-[var(--color-slate-muted)]">
                         Intended audience
                       </dt>
-                      <dd className="mt-2 text-[14px] leading-[1.65] text-[var(--color-charcoal)]">
+                      <dd className="type-supporting mt-1.5 text-[var(--color-charcoal)]">
                         {product.audience}
                       </dd>
                     </div>
@@ -71,8 +71,8 @@ export function ProductsPage() {
       <ClosingCTABand
         kicker="Product enquiries"
         title="Interested in YUVORA POS?"
-        description="Contact Yuvora Tech for verified product information as it becomes available."
-        ctaLabel="Contact Yuvora Tech"
+        description="Contact YUVORA TECH for verified product information as it becomes available."
+        ctaLabel="Contact YUVORA TECH"
         theme="dark"
       />
     </>

@@ -4,10 +4,10 @@ import { SocialLinks } from './SocialLinks';
 import { COMPANY_INFO } from '../../data/company';
 
 /**
- * Editorial closing band for directing visitors into a scoped technical conversation.
+ * Editorial closing band for directing visitors into a conversation.
  */
 export function ClosingCTABand({
-  kicker = 'Start a Conversation',
+  kicker = 'Contact',
   title = 'What does your business need from technology?',
   description = 'Tell us what you are working through. We will discuss whether software development or an IT solution is the right fit.',
   ctaLabel = 'Contact YUVORA TECH',
@@ -24,21 +24,19 @@ export function ClosingCTABand({
           : 'border-t border-[var(--color-rule-light)] bg-[var(--color-paper-muted)]/70 text-[var(--color-charcoal)]'
       }
     >
-      <GridContainer className="py-16 sm:py-20 lg:py-24">
+      <GridContainer className="section-y-compact">
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-center">
           <div className="lg:col-span-8">
             <p
-              className={`font-mono text-[11px] uppercase tracking-[0.16em] ${
+              className={`type-eyebrow ${
                 isDark ? 'text-[var(--color-brand)]' : 'text-[var(--color-brand-strong)]'
               }`}
             >
               {kicker}
             </p>
-            <h2 className="mt-3 text-3xl font-semibold leading-[1.06] sm:text-4xl lg:text-[42px]">
-              {title}
-            </h2>
+            <h2 className="type-h2 mt-3">{title}</h2>
             <p
-              className={`mt-4 max-w-2xl text-[15px] leading-[1.65] ${
+              className={`type-body mt-4 max-w-2xl ${
                 isDark ? 'text-[var(--color-slate-on-dark)]' : 'text-[var(--color-slate-muted)]'
               }`}
             >
@@ -46,13 +44,13 @@ export function ClosingCTABand({
             </p>
           </div>
 
-          <div className="flex flex-col items-start gap-4 lg:col-span-4 lg:items-end">
+          <div className="flex flex-col items-start gap-3 lg:col-span-4 lg:items-end">
             <Button to="/contact" variant={isDark ? 'accent' : 'primary'}>
               {ctaLabel}
             </Button>
             <a
               href={`mailto:${COMPANY_INFO.contactEmail}`}
-              className={`font-mono text-[11px] tracking-[0.08em] transition-colors ${
+              className={`text-[13px] transition-colors ${
                 isDark
                   ? 'text-[var(--color-slate-on-dark)] hover:text-[var(--color-brand)]'
                   : 'text-[var(--color-slate-muted)] hover:text-[var(--color-brand-strong)]'
@@ -65,11 +63,11 @@ export function ClosingCTABand({
 
         {showContactChannels && (
           <div
-            className={`mt-12 flex flex-col justify-between gap-6 border-t pt-8 sm:flex-row sm:items-center ${
+            className={`mt-8 flex flex-col justify-between gap-6 border-t pt-6 sm:flex-row sm:items-center ${
               isDark ? 'border-[var(--color-rule-dark)]' : 'border-[var(--color-rule-light)]'
             }`}
           >
-            <div className="flex flex-wrap items-center gap-x-8 gap-y-3 font-mono text-[12px]">
+            <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-[14px]">
               <a
                 href={`mailto:${COMPANY_INFO.contactEmail}`}
                 className={`transition-colors ${
@@ -94,13 +92,13 @@ export function ClosingCTABand({
                 href={COMPANY_INFO.whatsappHref}
                 target="_blank"
                 rel="noopener noreferrer"
-                className={`transition-colors ${
+                className={`font-medium transition-colors ${
                   isDark
                     ? 'text-[var(--color-brand)] hover:underline'
                     : 'text-[var(--color-brand-strong)] hover:underline'
                 }`}
               >
-                WhatsApp Chat
+                WhatsApp chat
               </a>
             </div>
 

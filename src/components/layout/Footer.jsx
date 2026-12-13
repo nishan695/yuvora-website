@@ -9,20 +9,20 @@ export function Footer() {
 
   return (
     <footer className="border-t border-[var(--color-rule-dark)] bg-[var(--color-charcoal)] text-[var(--color-paper)]">
-      <GridContainer className="py-16 lg:py-20">
-        <div className="grid grid-cols-1 gap-12 lg:grid-cols-12">
+      <GridContainer className="py-12 sm:py-16">
+        <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-12">
           <div className="lg:col-span-5">
             <div className="w-fit max-w-full bg-[var(--color-paper)] p-1.5">
               <img
                 src={`${import.meta.env.BASE_URL}yuvora-logo.png`}
                 alt="YUVORA TECH — Where Ideas Become Innovation"
-                className="block h-auto w-[210px] max-w-full object-contain sm:w-[240px]"
+                className="block h-auto w-[180px] max-w-full object-contain sm:w-[200px]"
               />
             </div>
-            <p className="mt-5 max-w-sm text-[14px] leading-[1.7] text-[var(--color-slate-on-dark)]">
+            <p className="mt-4 max-w-sm text-[14px] leading-[1.6] text-[var(--color-slate-on-dark)]">
               {COMPANY_INFO.summary}
             </p>
-            <p className="mt-4 font-mono text-[11px] uppercase tracking-[0.12em] text-[var(--color-brand)]">
+            <p className="mt-3 text-[13px] font-medium text-[var(--color-brand)]">
               {COMPANY_INFO.location} · {COMPANY_INFO.timezone}
             </p>
             <div className="mt-5">
@@ -32,15 +32,15 @@ export function Footer() {
 
           <div className="grid grid-cols-2 gap-8 sm:grid-cols-3 lg:col-span-7">
             <div>
-              <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-[var(--color-slate-on-dark)]">
+              <p className="type-eyebrow text-[var(--color-slate-on-dark)]">
                 Navigation
               </p>
-              <ul className="mt-4 space-y-2.5">
+              <ul className="mt-4 space-y-2.5 text-[14px]">
                 {NAVIGATION_LINKS.map((item) => (
                   <li key={item.to}>
                     <Link
                       to={item.to}
-                      className="text-[14px] text-[var(--color-paper)]/85 transition-colors hover:text-[var(--color-brand)]"
+                      className="text-[var(--color-paper)]/85 transition-colors hover:text-[var(--color-brand)]"
                     >
                       {item.label}
                     </Link>
@@ -50,7 +50,7 @@ export function Footer() {
             </div>
 
             <div>
-              <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-[var(--color-slate-on-dark)]">
+              <p className="type-eyebrow text-[var(--color-slate-on-dark)]">
                 Company
               </p>
               <ul className="mt-4 space-y-2.5 text-[14px] text-[var(--color-paper)]/85">
@@ -66,23 +66,23 @@ export function Footer() {
                 </li>
                 <li>
                   <Link to="/services" className="hover:text-[var(--color-brand)]">
-                    IT Solutions
+                    IT solutions
                   </Link>
                 </li>
               </ul>
             </div>
 
             <div className="col-span-2 sm:col-span-1">
-              <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-[var(--color-slate-on-dark)]">
-                Direct Contact
+              <p className="type-eyebrow text-[var(--color-slate-on-dark)]">
+                Direct contact
               </p>
-              <ul className="mt-4 space-y-3 font-mono text-[12px] text-[var(--color-paper)]/85">
+              <ul className="mt-4 space-y-3 text-[13px] text-[var(--color-paper)]/85">
                 <li>
                   <a
                     href={`mailto:${COMPANY_INFO.contactEmail}`}
                     className="inline-flex items-center gap-2 break-all transition-colors hover:text-[var(--color-brand)]"
                   >
-                    <Mail size={13} strokeWidth={1.75} className="shrink-0 text-[var(--color-brand)]" />
+                    <Mail size={14} strokeWidth={1.75} className="shrink-0 text-[var(--color-brand)]" />
                     <span>{COMPANY_INFO.contactEmail}</span>
                   </a>
                 </li>
@@ -91,7 +91,7 @@ export function Footer() {
                     href={COMPANY_INFO.phoneHref}
                     className="inline-flex items-center gap-2 transition-colors hover:text-[var(--color-brand)]"
                   >
-                    <Phone size={13} strokeWidth={1.75} className="shrink-0 text-[var(--color-brand)]" />
+                    <Phone size={14} strokeWidth={1.75} className="shrink-0 text-[var(--color-brand)]" />
                     <span>{COMPANY_INFO.phone}</span>
                   </a>
                 </li>
@@ -103,26 +103,22 @@ export function Footer() {
                     className="inline-flex items-center gap-2 transition-colors hover:text-[var(--color-brand)]"
                   >
                     <MessageCircle
-                      size={13}
+                      size={14}
                       strokeWidth={1.75}
                       className="shrink-0 text-[var(--color-brand)]"
                     />
                     <span>WhatsApp</span>
                   </a>
                 </li>
-                <li className="pt-1 text-[var(--color-slate-on-dark)]">{COMPANY_INFO.location}</li>
+                <li className="pt-0.5 text-[var(--color-slate-on-dark)]">{COMPANY_INFO.location}</li>
               </ul>
             </div>
           </div>
         </div>
 
-        <div className="mt-16 flex flex-col items-start justify-between gap-4 border-t border-[var(--color-rule-dark)] pt-8 sm:flex-row sm:items-center">
-          <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-[var(--color-slate-on-dark)]">
-            &copy; {year} {COMPANY_INFO.name}
-          </p>
-          <p className="font-mono text-[11px] tracking-[0.08em] text-[var(--color-slate-on-dark)]">
-            Software products and IT solutions · {COMPANY_INFO.location}
-          </p>
+        <div className="mt-12 flex flex-col items-start justify-between gap-3 border-t border-[var(--color-rule-dark)] pt-6 text-[13px] text-[var(--color-slate-on-dark)] sm:flex-row sm:items-center">
+          <p>&copy; {year} {COMPANY_INFO.name}</p>
+          <p>Software products and IT solutions · {COMPANY_INFO.location}</p>
         </div>
       </GridContainer>
     </footer>

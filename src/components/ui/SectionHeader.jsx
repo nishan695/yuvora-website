@@ -1,7 +1,7 @@
 import { HairlineExpand, LineMask, Reveal } from '../motion/MotionPrimitives';
 
 /**
- * Editorial section header with index numeral, kicker, bold display title, and optional margin summary.
+ * Editorial section header with small eyebrow label, consistent H2 scale, and optional summary.
  */
 export function SectionHeader({
   index,
@@ -15,11 +15,11 @@ export function SectionHeader({
 
   return (
     <div className={className}>
-      <div className="flex items-center justify-between gap-4 pb-4">
+      <div className="flex items-center justify-between gap-4 pb-3">
         <div className="flex items-center gap-3">
           {index && (
             <span
-              className={`font-mono text-[11px] font-medium tracking-[0.12em] tabular-nums ${
+              className={`font-mono text-[11px] font-medium tracking-[0.08em] tabular-nums ${
                 isDark ? 'text-[var(--color-brand)]' : 'text-[var(--color-brand-strong)]'
               }`}
             >
@@ -27,7 +27,7 @@ export function SectionHeader({
             </span>
           )}
           <span
-            className={`font-mono text-[11px] uppercase tracking-[0.16em] ${
+            className={`type-eyebrow ${
               isDark ? 'text-[var(--color-slate-on-dark)]' : 'text-[var(--color-slate-muted)]'
             }`}
           >
@@ -38,9 +38,9 @@ export function SectionHeader({
 
       <HairlineExpand dark={isDark} />
 
-      <div className="mt-8 grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-end">
+      <div className="mt-6 grid grid-cols-1 gap-4 lg:grid-cols-12 lg:items-end lg:gap-8">
         <h2
-          className={`lg:col-span-7 text-3xl font-semibold leading-[1.03] sm:text-4xl lg:text-[46px] ${
+          className={`type-h2 lg:col-span-7 ${
             isDark ? 'text-[var(--color-paper)]' : 'text-[var(--color-charcoal)]'
           }`}
         >
@@ -50,7 +50,7 @@ export function SectionHeader({
         {summary && (
           <Reveal
             delay={0.08}
-            className={`lg:col-span-5 text-[15px] leading-[1.65] ${
+            className={`type-body lg:col-span-5 ${
               isDark ? 'text-[var(--color-slate-on-dark)]' : 'text-[var(--color-slate-muted)]'
             }`}
           >

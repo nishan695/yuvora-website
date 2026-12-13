@@ -19,7 +19,7 @@ const VARIANT_CLASSES = {
 };
 
 /**
- * Architectural action control supporting internal links, anchors, and buttons.
+ * Action control supporting internal links, anchors, and buttons.
  */
 export function Button({
   children,
@@ -31,7 +31,7 @@ export function Button({
   ...props
 }) {
   const isEditorial = variant === 'editorial' || variant === 'editorial-dark';
-  const baseClasses = `group inline-flex items-center justify-center gap-2.5 font-sans text-[13px] font-semibold tracking-[0.01em] transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-brand)] ${
+  const baseClasses = `group inline-flex items-center justify-center gap-2 font-sans text-[14px] font-medium transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-brand)] ${
     isEditorial ? '' : 'px-5 py-3 rounded-[2px]'
   } ${VARIANT_CLASSES[variant] || VARIANT_CLASSES.primary} ${className}`;
 
@@ -40,7 +40,7 @@ export function Button({
       <span>{children}</span>
       {icon && (
         <ArrowUpRight
-          size={14}
+          size={15}
           strokeWidth={1.75}
           className="transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
         />

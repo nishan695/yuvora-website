@@ -22,12 +22,12 @@ export function ProductMockupFrame({ product, theme = 'light' }) {
         </div>
       ) : (
         <div
-          className={`flex aspect-[16/10] min-h-[280px] flex-col justify-between p-6 sm:min-h-[360px] sm:p-9 ${
+          className={`flex aspect-[16/10] min-h-[260px] flex-col justify-between p-6 sm:min-h-[340px] sm:p-8 ${
             isDark ? 'bg-[var(--color-charcoal)]' : 'bg-[var(--color-paper-muted)]'
           }`}
         >
           <p
-            className={`font-mono text-[11px] uppercase tracking-[0.14em] ${
+            className={`type-eyebrow ${
               isDark ? 'text-[var(--color-slate-on-dark)]' : 'text-[var(--color-slate-muted)]'
             }`}
           >
@@ -36,14 +36,14 @@ export function ProductMockupFrame({ product, theme = 'light' }) {
           <div className="flex items-end justify-between gap-6">
             <div>
               <p
-                className={`font-[var(--font-display)] text-[34px] font-bold leading-none tracking-[-0.04em] sm:text-[48px] ${
+                className={`type-h2 ${
                   isDark ? 'text-[var(--color-paper)]' : 'text-[var(--color-charcoal)]'
                 }`}
               >
                 {product.name}
               </p>
               <p
-                className={`mt-3 max-w-md text-[14px] leading-[1.65] ${
+                className={`type-supporting mt-3 max-w-md ${
                   isDark ? 'text-[var(--color-slate-on-dark)]' : 'text-[var(--color-slate-muted)]'
                 }`}
               >
@@ -57,7 +57,7 @@ export function ProductMockupFrame({ product, theme = 'light' }) {
       )}
       {product.screenshotSrc && (
         <figcaption
-          className={`border-t px-4 py-3 font-mono text-[11px] ${
+          className={`type-supporting border-t px-4 py-3 ${
             isDark
               ? 'border-[var(--color-rule-dark)] text-[var(--color-slate-on-dark)]'
               : 'border-[var(--color-rule-light)] text-[var(--color-slate-muted)]'

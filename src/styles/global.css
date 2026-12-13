@@ -3,6 +3,8 @@
     background-color: var(--color-paper);
     color: var(--color-charcoal);
     font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 1.6;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     scroll-behavior: smooth;
@@ -14,6 +16,7 @@
     min-height: 100vh;
     background-color: var(--color-paper);
     color: var(--color-charcoal);
+    font-weight: 400;
     overflow-x: clip;
   }
 
@@ -32,7 +35,11 @@
   h3,
   h4 {
     font-family: var(--font-display);
-    letter-spacing: -0.032em;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
   }
 
   code,
@@ -46,6 +53,153 @@
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+}
+
+/* Centralized Typography System (4px spacing / deliberate scale) */
+@layer components {
+  .type-h1 {
+    font-family: var(--font-display);
+    font-size: 2.25rem; /* 36px mobile */
+    line-height: 1.08;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+  }
+
+  .type-h2 {
+    font-family: var(--font-display);
+    font-size: 1.625rem; /* 26px mobile */
+    line-height: 1.15;
+    font-weight: 600;
+    letter-spacing: -0.025em;
+  }
+
+  .type-h3 {
+    font-family: var(--font-display);
+    font-size: 1.25rem; /* 20px */
+    line-height: 1.28;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+  }
+
+  .type-h4 {
+    font-family: var(--font-display);
+    font-size: 1.0625rem; /* 17px */
+    line-height: 1.35;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+  }
+
+  .type-body {
+    font-family: var(--font-sans);
+    font-size: 0.9375rem; /* 15px */
+    line-height: 1.68;
+    font-weight: 400;
+  }
+
+  .type-lead {
+    font-family: var(--font-sans);
+    font-size: 1rem; /* 16px mobile */
+    line-height: 1.65;
+    font-weight: 400;
+  }
+
+  .type-supporting {
+    font-family: var(--font-sans);
+    font-size: 0.875rem; /* 14px */
+    line-height: 1.6;
+    font-weight: 400;
+  }
+
+  .type-eyebrow {
+    font-family: var(--font-mono);
+    font-size: 0.6875rem; /* 11px */
+    line-height: 1.3;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .section-y {
+    padding-top: 4rem; /* 64px */
+    padding-bottom: 4rem;
+  }
+
+  .section-y-compact {
+    padding-top: 3rem; /* 48px */
+    padding-bottom: 3rem;
+  }
+
+  @media (min-width: 640px) {
+    .type-h1 {
+      font-size: 3rem; /* 48px */
+      line-height: 1.06;
+    }
+
+    .type-h2 {
+      font-size: 2rem; /* 32px */
+      line-height: 1.12;
+    }
+
+    .type-h3 {
+      font-size: 1.375rem; /* 22px */
+    }
+
+    .type-h4 {
+      font-size: 1.125rem; /* 18px */
+    }
+
+    .type-body {
+      font-size: 1rem; /* 16px */
+    }
+
+    .type-lead {
+      font-size: 1.0625rem; /* 17px */
+    }
+
+    .section-y {
+      padding-top: 5rem; /* 80px */
+      padding-bottom: 5rem;
+    }
+
+    .section-y-compact {
+      padding-top: 3.5rem; /* 56px */
+      padding-bottom: 3.5rem;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .type-h1 {
+      font-size: 3.75rem; /* 60px (within 48–64px desktop spec) */
+      line-height: 1.04;
+    }
+
+    .type-h2 {
+      font-size: 2.375rem; /* 38px (within 30–40px desktop spec) */
+      line-height: 1.1;
+    }
+
+    .type-h3 {
+      font-size: 1.5rem; /* 24px (within 20–24px spec) */
+    }
+
+    .type-h4 {
+      font-size: 1.1875rem; /* 19px (within 17–19px spec) */
+    }
+
+    .type-lead {
+      font-size: 1.0625rem; /* 17px (within 15–17px body spec) */
+    }
+
+    .section-y {
+      padding-top: 6rem; /* 96px */
+      padding-bottom: 6rem;
+    }
+
+    .section-y-compact {
+      padding-top: 4.5rem; /* 72px */
+      padding-bottom: 4.5rem;
+    }
   }
 }
 
@@ -68,19 +222,4 @@
 
 .hairline-dark-b {
   border-bottom: 1px solid var(--color-rule-dark);
-}
-
-/* Subtle grid treatments for selected technical visuals */
-.bg-architectural-grid {
-  background-image:
-    linear-gradient(to right, rgba(23, 25, 29, 0.035) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(23, 25, 29, 0.035) 1px, transparent 1px);
-  background-size: 72px 72px;
-}
-
-.bg-architectural-grid-dark {
-  background-image:
-    linear-gradient(to right, rgba(245, 245, 240, 0.05) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(245, 245, 240, 0.05) 1px, transparent 1px);
-  background-size: 72px 72px;
 }

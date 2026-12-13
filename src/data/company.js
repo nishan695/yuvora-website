@@ -22,9 +22,9 @@ export const COMPANY_INFO = {
   origin: 'Kathmandu, Nepal',
   timezone: 'NPT · UTC+05:45',
   contactEmail: 'techyuvora@gmail.com',
-  phone: '+977 9765860097',
-  phoneHref: 'tel:+9779765860097',
-  whatsapp: '+977 9768560097',
+  phone: '+977 976-8560097',
+  phoneHref: 'tel:+9779768560097',
+  whatsapp: '+977 976-8560097',
   whatsappHref: SOCIAL_LINKS.whatsapp,
   mission:
     'Build practical software products and IT solutions around real business needs.',

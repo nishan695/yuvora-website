@@ -1,4 +1,4 @@
-import { ArrowUpRight, Mail, MessageCircle, Phone } from 'lucide-react';
+import { ArrowUpRight, Mail, MapPin, MessageCircle, Phone } from 'lucide-react';
 import { GridContainer } from '../components/layout/GridContainer';
 import { PageHero } from '../components/ui/PageHero';
 import { Button } from '../components/ui/Button';
@@ -26,95 +26,112 @@ export function ContactPage() {
   return (
     <>
       <PageHero
-        kicker={`Contact · ${COMPANY_INFO.location}`}
+        kicker="Contact"
         titleLines={['Tell us what your', 'business needs.']}
         summary="Share the business or technology challenge you are working through. We will start with the problem, not an assumed solution."
       />
 
       <section className="bg-white">
-        <GridContainer className="py-16 sm:py-20 lg:py-24">
-          <div className="grid grid-cols-1 gap-12 lg:grid-cols-12">
-            <aside className="space-y-8 lg:col-span-4 lg:border-r lg:border-[var(--color-rule-light)] lg:pr-8">
+        <GridContainer className="section-y-compact">
+          <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-start lg:gap-12">
+            <aside className="space-y-6 lg:col-span-5">
               <div>
-                <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-[var(--color-slate-muted)]">
-                  Email
+                <p className="type-eyebrow text-[var(--color-brand-strong)]">
+                  Direct channels
                 </p>
-                <a
-                  href={`mailto:${COMPANY_INFO.contactEmail}`}
-                  className="mt-2 inline-flex items-center gap-2 break-all text-[16px] font-semibold text-[var(--color-charcoal)] transition-colors hover:text-[var(--color-brand-strong)]"
-                >
-                  <Mail size={16} strokeWidth={1.75} className="shrink-0 text-[var(--color-brand-strong)]" />
-                  <span>{COMPANY_INFO.contactEmail}</span>
-                </a>
-              </div>
-
-              <div className="border-t border-[var(--color-rule-light)] pt-6">
-                <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-[var(--color-slate-muted)]">
-                  Phone
-                </p>
-                <a
-                  href={COMPANY_INFO.phoneHref}
-                  className="mt-2 inline-flex items-center gap-2 font-mono text-[15px] font-medium text-[var(--color-charcoal)] transition-colors hover:text-[var(--color-brand-strong)]"
-                >
-                  <Phone size={15} strokeWidth={1.75} className="shrink-0 text-[var(--color-brand-strong)]" />
-                  <span>{COMPANY_INFO.phone}</span>
-                </a>
-              </div>
-
-              <div className="border-t border-[var(--color-rule-light)] pt-6">
-                <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-[var(--color-slate-muted)]">
-                  WhatsApp
-                </p>
-                <a
-                  href={COMPANY_INFO.whatsappHref}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="group mt-3 inline-flex items-center gap-2.5 border border-[var(--color-brand-strong)] bg-[var(--color-brand-strong)] px-4 py-2.5 font-sans text-[13px] font-semibold text-white transition-colors hover:bg-[var(--color-brand-hover)] rounded-[2px]"
-                >
-                  <MessageCircle size={15} strokeWidth={1.75} />
-                  <span>Chat on WhatsApp</span>
-                  <ArrowUpRight
-                    size={14}
-                    strokeWidth={1.75}
-                    className="transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-                  />
-                </a>
-              </div>
-
-              <div className="border-t border-[var(--color-rule-light)] pt-6">
-                <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-[var(--color-slate-muted)]">
-                  Location
-                </p>
-                <p className="mt-2 text-[15px] font-medium text-[var(--color-charcoal)]">
-                  {COMPANY_INFO.location}
-                </p>
-                <p className="mt-1 text-[14px] text-[var(--color-slate-muted)]">
-                  {COMPANY_INFO.timezone}
+                <h2 className="type-h3 mt-2 text-[var(--color-charcoal)]">
+                  Reach YUVORA TECH
+                </h2>
+                <p className="type-supporting mt-2 text-[var(--color-slate-muted)]">
+                  Connect directly via email, phone, or WhatsApp, or send your inquiry details using
+                  the form.
                 </p>
               </div>
 
-              <div className="border-t border-[var(--color-rule-light)] pt-6">
-                <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-[var(--color-slate-muted)]">
-                  Social Channels
-                </p>
-                <SocialLinks showLabels className="mt-3" />
-              </div>
+              <div className="divide-y divide-[var(--color-rule-light)] border-y border-[var(--color-rule-light)]">
+                <div className="py-4">
+                  <p className="text-[13px] font-medium text-[var(--color-slate-muted)]">
+                    Email
+                  </p>
+                  <a
+                    href={`mailto:${COMPANY_INFO.contactEmail}`}
+                    className="mt-1.5 inline-flex items-center gap-2.5 break-all text-[15px] font-medium text-[var(--color-charcoal)] transition-colors hover:text-[var(--color-brand-strong)]"
+                  >
+                    <Mail size={16} strokeWidth={1.75} className="shrink-0 text-[var(--color-brand-strong)]" />
+                    <span>{COMPANY_INFO.contactEmail}</span>
+                  </a>
+                </div>
 
-              <div className="border-t border-[var(--color-rule-light)] pt-6">
-                <p className="text-[14px] leading-[1.7] text-[var(--color-slate-muted)]">
-                  Submitting the form opens your email app pre-filled with these details so you can
-                  review and send your message directly.
-                </p>
+                <div className="py-4">
+                  <p className="text-[13px] font-medium text-[var(--color-slate-muted)]">
+                    Phone
+                  </p>
+                  <a
+                    href={COMPANY_INFO.phoneHref}
+                    className="mt-1.5 inline-flex items-center gap-2.5 text-[15px] font-medium text-[var(--color-charcoal)] transition-colors hover:text-[var(--color-brand-strong)]"
+                  >
+                    <Phone size={15} strokeWidth={1.75} className="shrink-0 text-[var(--color-brand-strong)]" />
+                    <span>{COMPANY_INFO.phone}</span>
+                  </a>
+                </div>
+
+                <div className="py-4">
+                  <p className="text-[13px] font-medium text-[var(--color-slate-muted)]">
+                    Location
+                  </p>
+                  <div className="mt-1.5 flex items-center gap-2.5 text-[15px] font-medium text-[var(--color-charcoal)]">
+                    <MapPin size={15} strokeWidth={1.75} className="shrink-0 text-[var(--color-brand-strong)]" />
+                    <span>{COMPANY_INFO.location}</span>
+                  </div>
+                  <p className="type-supporting mt-1 pl-6 text-[var(--color-slate-muted)]">
+                    {COMPANY_INFO.timezone}
+                  </p>
+                </div>
+
+                <div className="py-4">
+                  <p className="text-[13px] font-medium text-[var(--color-slate-muted)]">
+                    WhatsApp
+                  </p>
+                  <a
+                    href={COMPANY_INFO.whatsappHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group mt-2.5 inline-flex items-center gap-2 rounded-[2px] border border-[var(--color-brand-strong)] bg-[var(--color-brand-strong)] px-4 py-2.5 font-sans text-[14px] font-medium text-white transition-colors hover:bg-[var(--color-brand-hover)]"
+                  >
+                    <MessageCircle size={15} strokeWidth={1.75} />
+                    <span>Chat on WhatsApp</span>
+                    <ArrowUpRight
+                      size={14}
+                      strokeWidth={1.75}
+                      className="transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                    />
+                  </a>
+                </div>
+
+                <div className="py-4">
+                  <p className="text-[13px] font-medium text-[var(--color-slate-muted)]">
+                    Social channels
+                  </p>
+                  <SocialLinks showLabels className="mt-2.5" />
+                </div>
               </div>
             </aside>
 
-            <div className="lg:col-span-8">
-              <form onSubmit={handleSubmit} className="space-y-6">
-                <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
+            <div className="border border-[var(--color-rule-light)] bg-[var(--color-paper)]/55 p-6 sm:p-8 lg:col-span-7">
+              <h2 className="type-h3 text-[var(--color-charcoal)]">
+                Send an inquiry
+              </h2>
+              <p className="type-supporting mt-1.5 text-[var(--color-slate-muted)]">
+                Submitting opens your email app pre-filled with your message details so you can
+                review and send directly.
+              </p>
+
+              <form onSubmit={handleSubmit} className="mt-6 space-y-5">
+                <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
                   <div>
                     <label
                       htmlFor="contact-name"
-                      className="block text-[13px] font-medium text-[var(--color-charcoal)]"
+                      className="block text-[14px] font-medium text-[var(--color-charcoal)]"
                     >
                       Your name
                     </label>
@@ -125,13 +142,13 @@ export function ContactPage() {
                       autoComplete="name"
                       required
                       placeholder="Full name"
-                      className="mt-2 w-full border border-[var(--color-rule-strong)] bg-white px-4 py-3 text-[15px] text-[var(--color-charcoal)] outline-none transition-colors focus:border-[var(--color-brand)]"
+                      className="mt-2 w-full rounded-[2px] border border-[var(--color-rule-strong)] bg-white px-4 py-2.5 text-[15px] text-[var(--color-charcoal)] outline-none transition-colors focus:border-[var(--color-brand)]"
                     />
                   </div>
                   <div>
                     <label
                       htmlFor="contact-email"
-                      className="block text-[13px] font-medium text-[var(--color-charcoal)]"
+                      className="block text-[14px] font-medium text-[var(--color-charcoal)]"
                     >
                       Email address
                     </label>
@@ -142,7 +159,7 @@ export function ContactPage() {
                       autoComplete="email"
                       required
                       placeholder="you@example.com"
-                      className="mt-2 w-full border border-[var(--color-rule-strong)] bg-white px-4 py-3 text-[15px] text-[var(--color-charcoal)] outline-none transition-colors focus:border-[var(--color-brand)]"
+                      className="mt-2 w-full rounded-[2px] border border-[var(--color-rule-strong)] bg-white px-4 py-2.5 text-[15px] text-[var(--color-charcoal)] outline-none transition-colors focus:border-[var(--color-brand)]"
                     />
                   </div>
                 </div>
@@ -150,14 +167,14 @@ export function ContactPage() {
                 <div>
                   <label
                     htmlFor="contact-scope"
-                    className="block text-[13px] font-medium text-[var(--color-charcoal)]"
+                    className="block text-[14px] font-medium text-[var(--color-charcoal)]"
                   >
                     What is your inquiry about?
                   </label>
                   <select
                     id="contact-scope"
                     name="scope"
-                    className="mt-2 w-full border border-[var(--color-rule-strong)] bg-white px-4 py-3 text-[15px] text-[var(--color-charcoal)] outline-none transition-colors focus:border-[var(--color-brand)]"
+                    className="mt-2 w-full rounded-[2px] border border-[var(--color-rule-strong)] bg-white px-4 py-2.5 text-[15px] text-[var(--color-charcoal)] outline-none transition-colors focus:border-[var(--color-brand)]"
                   >
                     <option value="Software development">Software development</option>
                     <option value="IT solutions">IT solutions</option>
@@ -169,17 +186,17 @@ export function ContactPage() {
                 <div>
                   <label
                     htmlFor="contact-brief"
-                    className="block text-[13px] font-medium text-[var(--color-charcoal)]"
+                    className="block text-[14px] font-medium text-[var(--color-charcoal)]"
                   >
                     How can we help?
                   </label>
                   <textarea
                     id="contact-brief"
                     name="brief"
-                    rows={6}
+                    rows={5}
                     required
                     placeholder="Describe the business need or technology challenge."
-                    className="mt-2 w-full border border-[var(--color-rule-strong)] bg-white px-4 py-3 text-[15px] leading-[1.6] text-[var(--color-charcoal)] outline-none transition-colors focus:border-[var(--color-brand)]"
+                    className="mt-2 w-full rounded-[2px] border border-[var(--color-rule-strong)] bg-white px-4 py-2.5 text-[15px] leading-[1.6] text-[var(--color-charcoal)] outline-none transition-colors focus:border-[var(--color-brand)]"
                   />
                 </div>
 

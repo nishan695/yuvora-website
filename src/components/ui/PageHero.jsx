@@ -2,7 +2,7 @@ import { GridContainer } from '../layout/GridContainer';
 import { LineMask, Reveal } from '../motion/MotionPrimitives';
 
 /**
- * Art-directed page hero with strong typographic hierarchy and optional asymmetric visual slot.
+ * Editorial page hero with consistent scale and optional asymmetric visual slot.
  */
 export function PageHero({
   kicker,
@@ -29,20 +29,20 @@ export function PageHero({
           : ''
       }`}
     >
-      <GridContainer className="py-16 sm:py-20 lg:py-24">
-        <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:items-center">
-          <div className={aside ? 'lg:col-span-7' : 'lg:col-span-10'}>
+      <GridContainer className="section-y-compact">
+        <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-center lg:gap-12">
+          <div className={aside ? 'lg:col-span-7' : 'lg:col-span-9'}>
             <Reveal delay={0.04}>
               <div
-                className={`inline-flex items-center gap-2.5 border px-3 py-1 rounded-[2px] ${
+                className={`inline-flex items-center gap-2 rounded-[2px] border px-3 py-1 ${
                   isDark
                     ? 'border-[var(--color-rule-dark)] bg-[var(--color-charcoal-elevated)]'
                     : 'border-[var(--color-rule-light)] bg-[var(--color-paper-pure)]/90'
                 }`}
               >
-                <span className="h-1.5 w-1.5 bg-[var(--color-brand)]" />
+                <span className="h-1.5 w-1.5 bg-[var(--color-brand)]" aria-hidden="true" />
                 <span
-                  className={`font-mono text-[10px] uppercase tracking-[0.16em] ${
+                  className={`type-eyebrow ${
                     isDark ? 'text-[var(--color-slate-on-dark)]' : 'text-[var(--color-slate-muted)]'
                   }`}
                 >
@@ -52,7 +52,7 @@ export function PageHero({
             </Reveal>
 
             <h1
-              className={`mt-7 text-[40px] font-semibold leading-[1.06] tracking-[-0.035em] sm:text-[54px] lg:text-[64px] ${
+              className={`type-h1 mt-5 ${
                 isDark ? 'text-[var(--color-paper)]' : 'text-[var(--color-charcoal)]'
               }`}
             >
@@ -66,7 +66,7 @@ export function PageHero({
             {summary && (
               <Reveal delay={0.2}>
                 <p
-                  className={`mt-7 max-w-2xl text-[16px] leading-[1.68] sm:text-[18px] ${
+                  className={`type-lead mt-5 max-w-2xl ${
                     isDark ? 'text-[var(--color-slate-on-dark)]' : 'text-[var(--color-slate-muted)]'
                   }`}
                 >
@@ -76,7 +76,7 @@ export function PageHero({
             )}
 
             {actions && (
-              <Reveal delay={0.26} className="mt-9 flex flex-wrap items-center gap-4">
+              <Reveal delay={0.26} className="mt-7 flex flex-wrap items-center gap-4">
                 {actions}
               </Reveal>
             )}

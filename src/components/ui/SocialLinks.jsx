@@ -81,12 +81,12 @@ export function SocialLinks({ theme = 'light', showLabels = false, className = '
   const isDark = theme === 'dark';
 
   const baseItemClass = showLabels
-    ? `inline-flex items-center gap-2 border px-3 py-2 font-mono text-[11px] uppercase tracking-[0.1em] transition-colors rounded-[2px] ${
+    ? `inline-flex items-center gap-2 rounded-[2px] border px-3 py-1.5 font-sans text-[13px] font-medium transition-colors ${
         isDark
           ? 'border-[var(--color-rule-dark)] text-[var(--color-paper)]/85 hover:border-[var(--color-brand)] hover:text-[var(--color-brand)]'
           : 'border-[var(--color-rule-light)] bg-white text-[var(--color-charcoal)] hover:border-[var(--color-brand-strong)] hover:text-[var(--color-brand-strong)]'
       }`
-    : `inline-flex h-9 w-9 items-center justify-center border transition-colors rounded-[2px] ${
+    : `inline-flex h-9 w-9 items-center justify-center rounded-[2px] border transition-colors ${
         isDark
           ? 'border-[var(--color-rule-dark)] text-[var(--color-paper)]/80 hover:border-[var(--color-brand)] hover:text-[var(--color-brand)]'
           : 'border-[var(--color-rule-light)] bg-white text-[var(--color-charcoal)] hover:border-[var(--color-brand-strong)] hover:text-[var(--color-brand-strong)]'
