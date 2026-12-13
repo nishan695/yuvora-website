@@ -248,6 +248,7 @@ export function HomePage() {
         title="Tell us what your business needs from technology."
         description="Get in touch to discuss software development or an IT solution for your business."
         ctaLabel="Contact YUVORA TECH"
+        showContactChannels
       />
     </>
   );

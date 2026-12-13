@@ -5,15 +5,27 @@ export const NAVIGATION_LINKS = [
   { label: 'Contact', to: '/contact' },
 ];
 
+export const SOCIAL_LINKS = {
+  facebook: 'https://www.facebook.com/yuvoratech',
+  instagram: 'https://www.instagram.com/yuvora_tech/',
+  tiktok: 'https://www.tiktok.com/@yuvora.tech',
+  whatsapp: 'https://wa.me/9779765860097',
+  linkedin: null, // Unconfigured until official company profile is provided
+};
+
 export const COMPANY_INFO = {
   name: 'YUVORA TECH',
-  legalName: 'Yuvora Tech Pvt. Ltd.',
   tagline: 'Software Products & IT Solutions',
   summary:
     'YUVORA TECH builds practical software products and digital solutions that help businesses simplify operations and move forward.',
+  location: 'Kathmandu, Nepal',
   origin: 'Kathmandu, Nepal',
   timezone: 'NPT · UTC+05:45',
-  contactEmail: 'contact@yuvoratech.com',
+  contactEmail: 'techyuvora@gmail.com',
+  phone: '+977 9765860097',
+  phoneHref: 'tel:+9779765860097',
+  whatsapp: '+977 9765860097',
+  whatsappHref: SOCIAL_LINKS.whatsapp,
   mission:
     'Build practical software products and IT solutions around real business needs.',
   vision:

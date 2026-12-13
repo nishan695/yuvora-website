@@ -1,5 +1,6 @@
 import { GridContainer } from '../layout/GridContainer';
 import { Button } from './Button';
+import { SocialLinks } from './SocialLinks';
 import { COMPANY_INFO } from '../../data/company';
 
 /**
@@ -9,8 +10,9 @@ export function ClosingCTABand({
   kicker = 'Start a Conversation',
   title = 'What does your business need from technology?',
   description = 'Tell us what you are working through. We will discuss whether software development or an IT solution is the right fit.',
-  ctaLabel = 'Contact Yuvora Tech',
+  ctaLabel = 'Contact YUVORA TECH',
   theme = 'dark',
+  showContactChannels = false,
 }) {
   const isDark = theme === 'dark';
 
@@ -48,15 +50,63 @@ export function ClosingCTABand({
             <Button to="/contact" variant={isDark ? 'accent' : 'primary'}>
               {ctaLabel}
             </Button>
-            <span
-              className={`font-mono text-[11px] tracking-[0.08em] ${
-                isDark ? 'text-[var(--color-slate-on-dark)]' : 'text-[var(--color-slate-muted)]'
+            <a
+              href={`mailto:${COMPANY_INFO.contactEmail}`}
+              className={`font-mono text-[11px] tracking-[0.08em] transition-colors ${
+                isDark
+                  ? 'text-[var(--color-slate-on-dark)] hover:text-[var(--color-brand)]'
+                  : 'text-[var(--color-slate-muted)] hover:text-[var(--color-brand-strong)]'
               }`}
             >
-              {COMPANY_INFO.origin} · {COMPANY_INFO.contactEmail}
-            </span>
+              {COMPANY_INFO.location} · {COMPANY_INFO.contactEmail}
+            </a>
           </div>
         </div>
+
+        {showContactChannels && (
+          <div
+            className={`mt-12 flex flex-col justify-between gap-6 border-t pt-8 sm:flex-row sm:items-center ${
+              isDark ? 'border-[var(--color-rule-dark)]' : 'border-[var(--color-rule-light)]'
+            }`}
+          >
+            <div className="flex flex-wrap items-center gap-x-8 gap-y-3 font-mono text-[12px]">
+              <a
+                href={`mailto:${COMPANY_INFO.contactEmail}`}
+                className={`transition-colors ${
+                  isDark
+                    ? 'text-[var(--color-paper)]/90 hover:text-[var(--color-brand)]'
+                    : 'text-[var(--color-charcoal)] hover:text-[var(--color-brand-strong)]'
+                }`}
+              >
+                {COMPANY_INFO.contactEmail}
+              </a>
+              <a
+                href={COMPANY_INFO.phoneHref}
+                className={`transition-colors ${
+                  isDark
+                    ? 'text-[var(--color-paper)]/90 hover:text-[var(--color-brand)]'
+                    : 'text-[var(--color-charcoal)] hover:text-[var(--color-brand-strong)]'
+                }`}
+              >
+                {COMPANY_INFO.phone}
+              </a>
+              <a
+                href={COMPANY_INFO.whatsappHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={`transition-colors ${
+                  isDark
+                    ? 'text-[var(--color-brand)] hover:underline'
+                    : 'text-[var(--color-brand-strong)] hover:underline'
+                }`}
+              >
+                WhatsApp Chat
+              </a>
+            </div>
+
+            <SocialLinks theme={theme} showLabels />
+          </div>
+        )}
       </GridContainer>
     </section>
   );

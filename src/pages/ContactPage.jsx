@@ -1,6 +1,8 @@
+import { ArrowUpRight, Mail, MessageCircle, Phone } from 'lucide-react';
 import { GridContainer } from '../components/layout/GridContainer';
 import { PageHero } from '../components/ui/PageHero';
 import { Button } from '../components/ui/Button';
+import { SocialLinks } from '../components/ui/SocialLinks';
 import { COMPANY_INFO } from '../data/company';
 
 export function ContactPage() {
@@ -24,7 +26,7 @@ export function ContactPage() {
   return (
     <>
       <PageHero
-        kicker={`Contact · ${COMPANY_INFO.origin}`}
+        kicker={`Contact · ${COMPANY_INFO.location}`}
         titleLines={['Tell us what your', 'business needs.']}
         summary="Share the business or technology challenge you are working through. We will start with the problem, not an assumed solution."
       />
@@ -39,9 +41,43 @@ export function ContactPage() {
                 </p>
                 <a
                   href={`mailto:${COMPANY_INFO.contactEmail}`}
-                  className="mt-2 inline-block text-[16px] font-semibold text-[var(--color-charcoal)] hover:text-[var(--color-brand-strong)]"
+                  className="mt-2 inline-flex items-center gap-2 break-all text-[16px] font-semibold text-[var(--color-charcoal)] transition-colors hover:text-[var(--color-brand-strong)]"
                 >
-                  {COMPANY_INFO.contactEmail}
+                  <Mail size={16} strokeWidth={1.75} className="shrink-0 text-[var(--color-brand-strong)]" />
+                  <span>{COMPANY_INFO.contactEmail}</span>
+                </a>
+              </div>
+
+              <div className="border-t border-[var(--color-rule-light)] pt-6">
+                <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-[var(--color-slate-muted)]">
+                  Phone
+                </p>
+                <a
+                  href={COMPANY_INFO.phoneHref}
+                  className="mt-2 inline-flex items-center gap-2 font-mono text-[15px] font-medium text-[var(--color-charcoal)] transition-colors hover:text-[var(--color-brand-strong)]"
+                >
+                  <Phone size={15} strokeWidth={1.75} className="shrink-0 text-[var(--color-brand-strong)]" />
+                  <span>{COMPANY_INFO.phone}</span>
+                </a>
+              </div>
+
+              <div className="border-t border-[var(--color-rule-light)] pt-6">
+                <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-[var(--color-slate-muted)]">
+                  WhatsApp
+                </p>
+                <a
+                  href={COMPANY_INFO.whatsappHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group mt-3 inline-flex items-center gap-2.5 border border-[var(--color-brand-strong)] bg-[var(--color-brand-strong)] px-4 py-2.5 font-sans text-[13px] font-semibold text-white transition-colors hover:bg-[var(--color-brand-hover)] rounded-[2px]"
+                >
+                  <MessageCircle size={15} strokeWidth={1.75} />
+                  <span>Chat on WhatsApp</span>
+                  <ArrowUpRight
+                    size={14}
+                    strokeWidth={1.75}
+                    className="transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                  />
                 </a>
               </div>
 
@@ -50,7 +86,7 @@ export function ContactPage() {
                   Location
                 </p>
                 <p className="mt-2 text-[15px] font-medium text-[var(--color-charcoal)]">
-                  {COMPANY_INFO.origin}
+                  {COMPANY_INFO.location}
                 </p>
                 <p className="mt-1 text-[14px] text-[var(--color-slate-muted)]">
                   {COMPANY_INFO.timezone}
@@ -58,9 +94,16 @@ export function ContactPage() {
               </div>
 
               <div className="border-t border-[var(--color-rule-light)] pt-6">
+                <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-[var(--color-slate-muted)]">
+                  Social Channels
+                </p>
+                <SocialLinks showLabels className="mt-3" />
+              </div>
+
+              <div className="border-t border-[var(--color-rule-light)] pt-6">
                 <p className="text-[14px] leading-[1.7] text-[var(--color-slate-muted)]">
-                  Submitting the form opens your email app with the message details. Review and
-                  send the email there.
+                  Submitting the form opens your email app pre-filled with these details so you can
+                  review and send your message directly.
                 </p>
               </div>
             </aside>
@@ -98,7 +141,7 @@ export function ContactPage() {
                       type="email"
                       autoComplete="email"
                       required
-                      placeholder="name@company.com"
+                      placeholder="you@example.com"
                       className="mt-2 w-full border border-[var(--color-rule-strong)] bg-white px-4 py-3 text-[15px] text-[var(--color-charcoal)] outline-none transition-colors focus:border-[var(--color-brand)]"
                     />
                   </div>
@@ -141,7 +184,7 @@ export function ContactPage() {
                 </div>
 
                 <Button type="submit" variant="primary">
-                  Continue to email
+                  Open in your email app
                 </Button>
               </form>
             </div>

@@ -6,19 +6,11 @@ import { Reveal } from '../components/motion/MotionPrimitives';
 import { COMPANY_INFO } from '../data/company';
 import { FOUNDERS } from '../data/founders';
 
-function getFounderInitials(name) {
-  return name
-    .split(/\s+/)
-    .map((part) => part[0])
-    .join('')
-    .slice(0, 2);
-}
-
 export function CompanyPage() {
   return (
     <>
       <PageHero
-        kicker={`About YUVORA TECH · ${COMPANY_INFO.origin}`}
+        kicker={`About ${COMPANY_INFO.name} · ${COMPANY_INFO.location}`}
         titleLines={['A technology company', 'building for real needs.']}
         summary={COMPANY_INFO.summary}
       />
@@ -102,74 +94,48 @@ export function CompanyPage() {
         </GridContainer>
       </section>
 
-      <section className="border-y border-[var(--color-rule-light)] bg-[var(--color-paper)]">
+      <section
+        id="our-team"
+        className="border-y border-[var(--color-rule-light)] bg-[var(--color-paper)]"
+      >
         <GridContainer className="py-16 sm:py-20 lg:py-24">
           <SectionHeader
-            kicker="Our founders"
-            title="The People Behind YUVORA"
-            summary="YUVORA TECH is built by a team of four founders with complementary responsibilities across product development and project management. We share a common ambition: to create useful technology and build solutions that address real-world needs."
+            kicker="Our Team"
+            title="The People Behind YUVORA TECH"
+            summary="YUVORA TECH is led by four founders sharing responsibilities across software engineering, interface design, and project delivery."
           />
 
-          <div className="mt-10 grid grid-cols-1 gap-x-6 gap-y-10 sm:grid-cols-2 xl:grid-cols-4">
-            {FOUNDERS.map((founder, index) => (
-              <Reveal key={founder.id} delay={index * 0.06}>
-                <article className="group">
-                  <figure>
-                    <div className="relative aspect-[4/5] overflow-hidden bg-[var(--color-paper-muted)]">
-                      {founder.photoUrl ? (
-                        <img
-                          src={founder.photoUrl}
-                          alt={founder.photoAlt || `${founder.name}, ${founder.designation}`}
-                          loading="lazy"
-                          decoding="async"
-                          className="h-full w-full object-cover transition-transform duration-500 motion-safe:group-hover:scale-[1.03]"
-                        />
-                      ) : (
-                        <div
-                          role="img"
-                          aria-label={`Portrait placeholder for ${founder.name}`}
-                          className="relative flex h-full w-full items-center justify-center overflow-hidden bg-[var(--color-paper-muted)] transition-colors duration-300 group-hover:bg-white"
-                        >
-                          <span
-                            aria-hidden="true"
-                            className="absolute inset-4 border border-[var(--color-rule-light)]"
-                          />
-                          <span
-                            aria-hidden="true"
-                            className="font-display text-[64px] font-semibold tracking-[-0.06em] text-[var(--color-brand)]/35 transition-transform duration-300 motion-safe:group-hover:scale-105 sm:text-[72px]"
-                          >
-                            {getFounderInitials(founder.name)}
-                          </span>
-                          <span className="absolute bottom-7 left-7 font-mono text-[10px] uppercase tracking-[0.12em] text-[var(--color-slate-muted)]">
-                            Portrait placeholder
-                          </span>
-                          <span className="absolute right-7 top-7 font-mono text-[10px] tracking-[0.12em] text-[var(--color-slate-muted)]">
-                            0{index + 1}
-                          </span>
-                        </div>
-                      )}
+          <div className="mt-12 grid grid-cols-1 gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-4">
+            {FOUNDERS.map((member, index) => (
+              <Reveal key={member.id} delay={index * 0.06}>
+                <article className="group flex h-full flex-col">
+                  <figure className="flex h-full flex-col">
+                    <div className="relative aspect-[4/5] overflow-hidden border border-[var(--color-rule-light)] bg-[var(--color-paper-muted)] transition-colors duration-300 group-hover:border-[var(--color-brand-strong)]/50">
+                      <img
+                        src={member.photoUrl}
+                        alt={member.photoAlt}
+                        loading="lazy"
+                        decoding="async"
+                        className="h-full w-full object-cover object-top transition-transform duration-500 motion-safe:group-hover:scale-[1.03]"
+                      />
+                      <span
+                        aria-hidden="true"
+                        className="absolute right-3 top-3 border border-white/25 bg-[var(--color-charcoal)]/80 px-2 py-0.5 font-mono text-[10px] tracking-[0.12em] text-[var(--color-paper)]"
+                      >
+                        0{index + 1}
+                      </span>
                     </div>
-                    <figcaption className="mt-5 border-t border-[var(--color-rule-light)] pt-4">
+
+                    <figcaption className="mt-5 flex flex-1 flex-col border-t border-[var(--color-rule-light)] pt-4 transition-colors duration-300 group-hover:border-[var(--color-brand)]">
                       <h3 className="font-display text-[21px] font-semibold tracking-[-0.03em] text-[var(--color-charcoal)]">
-                        {founder.name}
+                        {member.name}
                       </h3>
-                      <p className="mt-1 font-mono text-[10px] uppercase leading-[1.6] tracking-[0.08em] text-[var(--color-brand-strong)]">
-                        {founder.designation}
+                      <p className="mt-1 font-mono text-[11px] uppercase leading-[1.5] tracking-[0.08em] text-[var(--color-brand-strong)]">
+                        {member.designation}
                       </p>
                       <p className="mt-3 text-[14px] leading-[1.7] text-[var(--color-slate-muted)]">
-                        {founder.biography}
+                        {member.biography}
                       </p>
-                      {founder.linkedinUrl && (
-                        <a
-                          href={founder.linkedinUrl}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="mt-4 inline-flex text-[13px] font-semibold text-[var(--color-charcoal)] transition-colors hover:text-[var(--color-brand-strong)]"
-                        >
-                          LinkedIn
-                          <span className="sr-only"> profile for {founder.name}</span>
-                        </a>
-                      )}
                     </figcaption>
                   </figure>
                 </article>
@@ -187,14 +153,14 @@ export function CompanyPage() {
                 Based in Nepal
               </p>
               <h2 className="mt-3 text-[24px] font-semibold tracking-[-0.025em] sm:text-[30px]">
-                {COMPANY_INFO.origin}
+                {COMPANY_INFO.location}
               </h2>
             </div>
             <div className="border-t border-[var(--color-rule-dark)] pt-4 sm:col-span-1 lg:col-span-3 lg:col-start-7">
               <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-[var(--color-slate-on-dark)]">
                 Company
               </p>
-              <p className="mt-2 text-[14px]">{COMPANY_INFO.legalName}</p>
+              <p className="mt-2 text-[14px]">{COMPANY_INFO.name}</p>
             </div>
             <div className="border-t border-[var(--color-rule-dark)] pt-4 lg:col-span-3">
               <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-[var(--color-slate-on-dark)]">

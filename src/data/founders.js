@@ -1,7 +1,7 @@
 import nishanPhoto from '../components/image/nishan.webp';
+import aadarshPhoto from '../components/image/aadarsh.webp';
 import sanjogPhoto from '../components/image/sanjog.webp';
 import ganeshPhoto from '../components/image/ganesh.webp';
-import aadarshPhoto from '../components/image/aadarsh.webp';
 
 export const FOUNDERS = [
   {
@@ -9,29 +9,9 @@ export const FOUNDERS = [
     name: 'Nishan Singh',
     designation: 'Founder & Frontend Developer',
     biography:
-      "Nishan's role at YUVORA TECH is focused on frontend development and product interfaces.",
+      'Leads frontend development and user interface engineering at YUVORA TECH, focusing on responsive, dependable web experiences.',
     photoUrl: nishanPhoto,
-    photoAlt: 'Nishan Singh, Founder and Frontend Developer',
-    linkedinUrl: null,
-  },
-  {
-    id: 'sanjog-pathak',
-    name: 'Sanjog Pathak',
-    designation: 'Founder & Project Manager',
-    biography:
-      'Sanjog coordinates project work and brings a project-management perspective to the founding team.',
-    photoUrl: sanjogPhoto,
-    photoAlt: 'Sanjog Pathak, Founder and Project Manager',
-    linkedinUrl: null,
-  },
-  {
-    id: 'ganesh-nepali',
-    name: 'Ganesh Nepali',
-    designation: 'Founder & Frontend Developer',
-    biography:
-      'Ganesh contributes to frontend development across YUVORA TECH’s software products.',
-    photoUrl: ganeshPhoto,
-    photoAlt: 'Ganesh Nepali, Founder and Frontend Developer',
+    photoAlt: 'Nishan Singh, Founder and Frontend Developer at YUVORA TECH',
     linkedinUrl: null,
   },
   {
@@ -39,9 +19,29 @@ export const FOUNDERS = [
     name: 'Aadarsh Chaudhary',
     designation: 'Founder & Backend Developer',
     biography:
-      'Aadarsh contributes to backend development as YUVORA TECH builds its software products.',
+      'Develops backend services, APIs, and core server-side systems powering YUVORA TECH’s software products and business solutions.',
     photoUrl: aadarshPhoto,
-    photoAlt: 'Aadarsh Chaudhary, Founder and Backend Developer',
+    photoAlt: 'Aadarsh Chaudhary, Founder and Backend Developer at YUVORA TECH',
+    linkedinUrl: null,
+  },
+  {
+    id: 'sanjog-pathak',
+    name: 'Sanjog Pathak',
+    designation: 'Founder & Project Manager',
+    biography:
+      'Coordinates project planning, delivery timelines, and cross-team execution across product development and client work.',
+    photoUrl: sanjogPhoto,
+    photoAlt: 'Sanjog Pathak, Founder and Project Manager at YUVORA TECH',
+    linkedinUrl: null,
+  },
+  {
+    id: 'ganesh-nepali',
+    name: 'Ganesh Nepali',
+    designation: 'Founder & Frontend Developer',
+    biography:
+      'Builds frontend interfaces and interactive product workflows across YUVORA TECH’s software products and web platforms.',
+    photoUrl: ganeshPhoto,
+    photoAlt: 'Ganesh Nepali, Founder and Frontend Developer at YUVORA TECH',
     linkedinUrl: null,
   },
 ];
