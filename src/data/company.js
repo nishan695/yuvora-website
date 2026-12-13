@@ -9,7 +9,7 @@ export const SOCIAL_LINKS = {
   facebook: 'https://www.facebook.com/yuvoratech',
   instagram: 'https://www.instagram.com/yuvora_tech/',
   tiktok: 'https://www.tiktok.com/@yuvora.tech',
-  whatsapp: 'https://wa.me/9779765860097',
+  whatsapp: 'https://wa.me/9779768560097',
   linkedin: 'https://www.linkedin.com/company/yuvora-tech/',
 };
 
@@ -24,7 +24,7 @@ export const COMPANY_INFO = {
   contactEmail: 'techyuvora@gmail.com',
   phone: '+977 9765860097',
   phoneHref: 'tel:+9779765860097',
-  whatsapp: '+977 9765860097',
+  whatsapp: '+977 9768560097',
   whatsappHref: SOCIAL_LINKS.whatsapp,
   mission:
     'Build practical software products and IT solutions around real business needs.',
