@@ -3,6 +3,6 @@ import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
 
 export default defineConfig({
-  base: '/yuvora-website/',
+  base: 'public_html',
   plugins: [react(), tailwindcss()],
 });
