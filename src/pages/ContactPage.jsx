@@ -20,7 +20,7 @@ export function ContactPage() {
       ].join('\n')
     );
 
-    window.location.href = `mailto:${COMPANY_INFO.contactEmail}?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:${COMPANY_INFO.infoEmail}?subject=${subject}&body=${body}`;
   };
 
   return (
@@ -51,14 +51,40 @@ export function ContactPage() {
               <div className="divide-y divide-[var(--color-rule-light)] border-y border-[var(--color-rule-light)]">
                 <div className="py-4">
                   <p className="text-[14px] font-medium text-[var(--color-slate-muted)]">
-                    Email
+                    General inquiries
                   </p>
                   <a
-                    href={`mailto:${COMPANY_INFO.contactEmail}`}
+                    href={`mailto:${COMPANY_INFO.infoEmail}`}
                     className="mt-2 inline-flex items-center gap-3 break-all text-[16px] font-medium text-[var(--color-charcoal)] transition-colors hover:text-[var(--color-brand-strong)]"
                   >
                     <Mail size={16} strokeWidth={1.75} className="shrink-0 text-[var(--color-brand-strong)]" />
-                    <span>{COMPANY_INFO.contactEmail}</span>
+                    <span>{COMPANY_INFO.infoEmail}</span>
+                  </a>
+                </div>
+
+                <div className="py-4">
+                  <p className="text-[14px] font-medium text-[var(--color-slate-muted)]">
+                    Business &amp; partnerships
+                  </p>
+                  <a
+                    href={`mailto:${COMPANY_INFO.businessEmail}`}
+                    className="mt-2 inline-flex items-center gap-3 break-all text-[16px] font-medium text-[var(--color-charcoal)] transition-colors hover:text-[var(--color-brand-strong)]"
+                  >
+                    <Mail size={16} strokeWidth={1.75} className="shrink-0 text-[var(--color-brand-strong)]" />
+                    <span>{COMPANY_INFO.businessEmail}</span>
+                  </a>
+                </div>
+
+                <div className="py-4">
+                  <p className="text-[14px] font-medium text-[var(--color-slate-muted)]">
+                    Customer support
+                  </p>
+                  <a
+                    href={`mailto:${COMPANY_INFO.supportEmail}`}
+                    className="mt-2 inline-flex items-center gap-3 break-all text-[16px] font-medium text-[var(--color-charcoal)] transition-colors hover:text-[var(--color-brand-strong)]"
+                  >
+                    <Mail size={16} strokeWidth={1.75} className="shrink-0 text-[var(--color-brand-strong)]" />
+                    <span>{COMPANY_INFO.supportEmail}</span>
                   </a>
                 </div>
 

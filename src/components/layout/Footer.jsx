@@ -79,11 +79,29 @@ export function Footer() {
               <ul className="mt-4 space-y-3 text-[14px] text-[var(--color-paper)]/90">
                 <li>
                   <a
-                    href={`mailto:${COMPANY_INFO.contactEmail}`}
+                    href={`mailto:${COMPANY_INFO.infoEmail}`}
                     className="inline-flex items-center gap-2 break-all transition-colors hover:text-[var(--color-brand)]"
                   >
                     <Mail size={15} strokeWidth={1.75} className="shrink-0 text-[var(--color-brand)]" />
-                    <span>{COMPANY_INFO.contactEmail}</span>
+                    <span>{COMPANY_INFO.infoEmail}</span>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href={`mailto:${COMPANY_INFO.businessEmail}`}
+                    className="inline-flex items-center gap-2 break-all transition-colors hover:text-[var(--color-brand)]"
+                  >
+                    <Mail size={15} strokeWidth={1.75} className="shrink-0 text-[var(--color-brand)]" />
+                    <span>{COMPANY_INFO.businessEmail}</span>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href={`mailto:${COMPANY_INFO.supportEmail}`}
+                    className="inline-flex items-center gap-2 break-all transition-colors hover:text-[var(--color-brand)]"
+                  >
+                    <Mail size={15} strokeWidth={1.75} className="shrink-0 text-[var(--color-brand)]" />
+                    <span>{COMPANY_INFO.supportEmail}</span>
                   </a>
                 </li>
                 <li>

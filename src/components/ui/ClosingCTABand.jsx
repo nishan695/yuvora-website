@@ -49,14 +49,14 @@ export function ClosingCTABand({
               {ctaLabel}
             </Button>
             <a
-              href={`mailto:${COMPANY_INFO.contactEmail}`}
+              href={`mailto:${COMPANY_INFO.infoEmail}`}
               className={`text-[13px] transition-colors ${
                 isDark
                   ? 'text-[var(--color-slate-on-dark)] hover:text-[var(--color-brand)]'
                   : 'text-[var(--color-slate-muted)] hover:text-[var(--color-brand-strong)]'
               }`}
             >
-              {COMPANY_INFO.location} · {COMPANY_INFO.contactEmail}
+              {COMPANY_INFO.location} · {COMPANY_INFO.infoEmail}
             </a>
           </div>
         </div>
@@ -69,14 +69,14 @@ export function ClosingCTABand({
           >
             <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-[14px]">
               <a
-                href={`mailto:${COMPANY_INFO.contactEmail}`}
+                href={`mailto:${COMPANY_INFO.infoEmail}`}
                 className={`transition-colors ${
                   isDark
                     ? 'text-[var(--color-paper)]/90 hover:text-[var(--color-brand)]'
                     : 'text-[var(--color-charcoal)] hover:text-[var(--color-brand-strong)]'
                 }`}
               >
-                {COMPANY_INFO.contactEmail}
+                {COMPANY_INFO.infoEmail}
               </a>
               <a
                 href={COMPANY_INFO.phoneHref}
