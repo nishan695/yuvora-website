@@ -2,6 +2,7 @@ import nishanPhoto from '../components/image/nishan.webp';
 import aadarshPhoto from '../components/image/aadarsh.webp';
 import sanjogPhoto from '../components/image/sanjog.webp';
 import ganeshPhoto from '../components/image/ganesh.webp';
+import utkristaPhoto from '../components/image/Utkrista.webp';
 
 export const FOUNDERS = [
   {
@@ -42,6 +43,16 @@ export const FOUNDERS = [
       'Builds frontend interfaces and interactive product workflows across YUVORA TECH’s software products and web platforms.',
     photoUrl: ganeshPhoto,
     photoAlt: 'Ganesh Nepali, Founder and Frontend Developer at YUVORA TECH',
+    linkedinUrl: null,
+  },
+  {
+    id: 'utkrista-dhungel',
+    name: 'Utkrista Dhungel',
+    designation: 'Marketing',
+    biography:
+      'Handles marketing at YUVORA TECH, focusing on brand presence, outreach, and connecting our products and services with the businesses they serve.',
+    photoUrl: utkristaPhoto,
+    photoAlt: 'Utkrista Dhungel, Marketing at YUVORA TECH',
     linkedinUrl: null,
   },
 ];

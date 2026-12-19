@@ -6,7 +6,49 @@ import { Reveal } from '../components/motion/MotionPrimitives';
 import { COMPANY_INFO } from '../data/company';
 import { FOUNDERS } from '../data/founders';
 
+function TeamMemberCard({ member, index }) {
+  return (
+    <Reveal delay={index * 0.06}>
+      <article className="group flex h-full flex-col">
+        <figure className="flex h-full flex-col">
+          <div className="relative aspect-[4/5] overflow-hidden border border-[var(--color-rule-light)] bg-[var(--color-paper-muted)] transition-colors duration-300 group-hover:border-[var(--color-brand-strong)]/50">
+            <img
+              src={member.photoUrl}
+              alt={member.photoAlt}
+              loading="lazy"
+              decoding="async"
+              className="h-full w-full object-cover object-top transition-transform duration-500 motion-safe:group-hover:scale-[1.03]"
+            />
+            <span
+              aria-hidden="true"
+              className="absolute right-3 top-3 border border-white/25 bg-[var(--color-charcoal)]/80 px-2 py-0.5 font-mono text-[11px] text-[var(--color-paper)]"
+            >
+              0{index + 1}
+            </span>
+          </div>
+
+          <figcaption className="mt-4 flex flex-1 flex-col border-t border-[var(--color-rule-light)] pt-4 transition-colors duration-300 group-hover:border-[var(--color-brand)]">
+            <h3 className="type-h3 text-[var(--color-charcoal)]">{member.name}</h3>
+            <p className="type-supporting mt-1 font-medium text-[var(--color-brand-strong)]">
+              {member.designation}
+            </p>
+            <p className="type-supporting mt-3 text-[var(--color-slate-muted)]">
+              {member.biography}
+            </p>
+          </figcaption>
+        </figure>
+      </article>
+    </Reveal>
+  );
+}
+
 export function CompanyPage() {
+  const founders = FOUNDERS.filter((member) =>
+    member.designation.startsWith('Co-Founder'),
+  );
+  const otherTeamMembers = FOUNDERS.filter(
+    (member) => !member.designation.startsWith('Co-Founder'),
+  );
   return (
     <>
       <PageHero
@@ -102,46 +144,26 @@ export function CompanyPage() {
           <SectionHeader
             kicker="Our team"
             title="The People Behind YUVORA TECH"
-            summary="YUVORA TECH is led by four founders sharing responsibilities across software engineering, interface design, and project delivery."
+            summary="YUVORA TECH is led by four founders across software engineering, interface design, and project delivery, with marketing helping connect our work with the businesses we serve."
           />
 
           <div className="mt-10 grid grid-cols-1 gap-x-6 gap-y-8 sm:grid-cols-2 lg:grid-cols-4">
-            {FOUNDERS.map((member, index) => (
-              <Reveal key={member.id} delay={index * 0.06}>
-                <article className="group flex h-full flex-col">
-                  <figure className="flex h-full flex-col">
-                    <div className="relative aspect-[4/5] overflow-hidden border border-[var(--color-rule-light)] bg-[var(--color-paper-muted)] transition-colors duration-300 group-hover:border-[var(--color-brand-strong)]/50">
-                      <img
-                        src={member.photoUrl}
-                        alt={member.photoAlt}
-                        loading="lazy"
-                        decoding="async"
-                        className="h-full w-full object-cover object-top transition-transform duration-500 motion-safe:group-hover:scale-[1.03]"
-                      />
-                      <span
-                        aria-hidden="true"
-                        className="absolute right-3 top-3 border border-white/25 bg-[var(--color-charcoal)]/80 px-2 py-0.5 font-mono text-[11px] text-[var(--color-paper)]"
-                      >
-                        0{index + 1}
-                      </span>
-                    </div>
-
-                    <figcaption className="mt-4 flex flex-1 flex-col border-t border-[var(--color-rule-light)] pt-4 transition-colors duration-300 group-hover:border-[var(--color-brand)]">
-                      <h3 className="type-h3 text-[var(--color-charcoal)]">
-                        {member.name}
-                      </h3>
-                      <p className="type-supporting mt-1 font-medium text-[var(--color-brand-strong)]">
-                        {member.designation}
-                      </p>
-                      <p className="type-supporting mt-3 text-[var(--color-slate-muted)]">
-                        {member.biography}
-                      </p>
-                    </figcaption>
-                  </figure>
-                </article>
-              </Reveal>
+            {founders.map((member, index) => (
+              <TeamMemberCard key={member.id} member={member} index={index} />
             ))}
           </div>
+
+          {otherTeamMembers.length > 0 && (
+            <div className="mt-8 grid grid-cols-1 gap-x-6 gap-y-8 sm:grid-cols-2 lg:grid-cols-4">
+              {otherTeamMembers.map((member, index) => (
+                <TeamMemberCard
+                  key={member.id}
+                  member={member}
+                  index={founders.length + index}
+                />
+              ))}
+            </div>
+          )}
         </GridContainer>
       </section>
 
